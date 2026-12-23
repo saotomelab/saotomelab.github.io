@@ -482,7 +482,6 @@
       "showLink": "非表示"
     }
   ],
-  "publicationNote": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。",
   "homePhotos": "",
   "aboutPhotos": "",
   "memberPhotos": "",
@@ -1171,11 +1170,6 @@
       "page": "research",
       "source": "研究業績 / Publications",
       "replacement": "研究業績 / Publications"
-    },
-    {
-      "page": "research",
-      "source": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。",
-      "replacement": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。"
     },
     {
       "page": "research",

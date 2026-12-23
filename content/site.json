@@ -3,81 +3,155 @@
   "headline": "五月女研究室",
   "intro": "Saotome Laboratory",
   "about": "",
-  "tanpopo": "",
+  "tanpopo": "福島県外の現在の中高生世代が、将来、福島県出身者とともにライフイベント（交友・結婚・出産）を迎えるとき、他の世代の意見や非科学的主張に惑わされず、自らの知識で考え、主張できるようになるための放射線リスクコミュニケーションを構築するプロジェクトです。",
   "contact": "",
-  "news": [],
+  "news": [
+    {
+      "date": "2026-11-18",
+      "title": "ラジエーションハウス最新刊（第21巻）が発売",
+      "body": "五月女教授が医療監修を手掛けているラジエーションハウスの最新刊（第21巻）が発売！",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photos": ""
+    },
+    {
+      "date": "2026-08-28",
+      "title": "高橋助教の論文が日本放射線技術学会誌に掲載されました。",
+      "body": "高橋助教らの論文「Segment Anything Model を用いたクリックプロンプト型半自動領域抽出に基づく防護衣の破損面積計測」が、日本放射線技術学会雑誌 第82巻第11号「次世代を担う若手研究者による研究論文」特集号に掲載されました。",
+      "photos": "",
+      "linkLabel": "論文はこちら",
+      "url": "https://www.jstage.jst.go.jp/article/jjrt/82/11/82_26-1705/_article/-char/ja/",
+      "showLink": "表示"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "誕生日会（11月・12月生まれ）を行いました。",
+      "body": "11月誕生日の庄司さん（B4）と12月誕生日の大嶋くん（M1）の誕生日会を開催しました。\n",
+      "photos": "News/S__106700811-9746ccf0.jpg",
+      "showLink": "非表示"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "第54回日本磁気共鳴医学会大会への参加報告",
+      "body": "城山ホテル（鹿児島県）で開催された第54回日本磁気共鳴医学会大会に五月女教授・高橋助教・M1の大嶋、五明、山崎が参加しました。学会では、五月女教授の指導の下、M１の3人が学生スタッフとして学会運営補助を行いました。また，高橋助教が，「マルチスケール画像強調処理による深層学習を用いた胸部UTE MR画像における肺結節検出の改善」というテーマで口述発表を行いました。",
+      "photos": "News/photo-778a5d0f.jpg",
+      "showLink": "非表示"
+    },
+    {
+      "date": "2026-09-12",
+      "title": "JSRT研究発表トレーニングキャンプ2026への参加報告",
+      "body": "マホロバ・マインズ（神奈川県）で開催されたJSRT研究発表トレーニングキャンプ2026に五月女教授とB4の是枝が参加しました。",
+      "photos": "News/S__106700821-a93ccfb1.jpg",
+      "showLink": "非表示"
+    },
+    {
+      "date": "2026-09-05",
+      "title": "第20回日本診療放射線学会への参加報告",
+      "body": "つくば国際展示場（茨城県）で開催された第20回日本診療放射線学会に五月女教授・高橋助教・M1の大嶋、B4の庄司が参加しました。学会では、大嶋君が「fMRI を用いた足関節背屈運動時の脳賦活における再現性評価：ラン間および 1 時間間隔を空けたセッション間再現性の検討」、庄司さんが「3Dプリンタ製鋳型と超軟質ポリウレタンを用いたCRL計測実習用超音波ファントムの試作 」というテーマでポスター発表を行いました。また、大嶋くんが「ヤングチャレンジ賞」を受賞いたしました。",
+      "photos": "News/S__106700816-1ac28abe.jpg　\nNews/S__106700815-5ae2a939.jpg",
+      "showLink": "非表示"
+    },
+    {
+      "date": "2026-05-08",
+      "title": "2026 ISMRM-ISMRT Annual Meeting and Exhibitionへの参加報告",
+      "body": "International Convention Centre（ケープタウン，南アフリカ）で開催された2026 ISMRM-ISMRT Annual Meeting and Exhibitionに五月女教授・M2の相山、高荒が参加しました。学会では、Ｍ２の学生2名が「」、「」というテーマでポスター発表を行いました。",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photos": ""
+    }
+  ],
   "members": [
     {
-      "name": "五月女 康作",
+      "name": "五月女　康作",
       "role": "教授",
       "group": "スタッフ",
       "description": "",
       "image": "Member/saotome.png",
-      "url": "https://researchmap.jp/sao-lab"
+      "url": "https://researchmap.jp/sao-lab",
+      "englishName": "Saotome Kousaku",
+      "showLink": "表示"
     },
     {
-      "name": "高橋 将斗",
+      "name": "高橋　将斗",
       "role": "助教",
       "group": "スタッフ",
       "description": "",
-      "image": "Member/takahashi.jpg",
-      "url": "https://researchmap.jp/takahashima"
+      "image": "Member/S__106700822-1c390183.jpg",
+      "url": "https://researchmap.jp/takahashima",
+      "englishName": "Takahashi Masato",
+      "showLink": "表示"
     },
     {
-      "name": "髙橋 悠馬",
+      "name": "髙橋　悠馬",
       "role": "D1",
       "group": "博士後期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Takahashi Yuma",
+      "showLink": "非表示"
     },
     {
-      "name": "相山 優香",
+      "name": "相山　優香",
       "role": "M2",
       "group": "博士前期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Souyama　Yuka",
+      "showLink": "非表示"
     },
     {
-      "name": "高荒 愛結",
+      "name": "高荒　愛結",
       "role": "M2",
       "group": "博士前期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Takaara Ayu",
+      "showLink": "非表示"
     },
     {
-      "name": "大嶋 和磨",
+      "name": "大嶋　和磨",
       "role": "M1",
       "group": "博士前期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Ooshima Kazuma",
+      "showLink": "非表示"
     },
     {
-      "name": "五明 琉成",
+      "name": "五明　琉成",
       "role": "M1",
       "group": "博士前期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Gomyo Ryusei",
+      "showLink": "非表示"
     },
     {
-      "name": "山﨑 大地",
+      "name": "山﨑　大地",
       "role": "M1",
       "group": "博士前期課程",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Yamazaki Daichi",
+      "showLink": "非表示"
     },
     {
-      "name": "小川 琴子",
+      "name": "小川　琴子",
       "role": "B4",
       "group": "学部生",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Ogawa Kotoko",
+      "showLink": "非表示"
     },
     {
       "name": "是枝 菜々美",
@@ -85,7 +159,9 @@
       "group": "学部生",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Koreeda Nanami",
+      "showLink": "非表示"
     },
     {
       "name": "松浦 彩恵",
@@ -93,7 +169,9 @@
       "group": "学部生",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Matsuura Sae",
+      "showLink": "非表示"
     },
     {
       "name": "庄司 志紀",
@@ -101,20 +179,50 @@
       "group": "学部生",
       "description": "",
       "image": "",
-      "url": ""
+      "url": "",
+      "englishName": "Syouji Shiki",
+      "showLink": "非表示"
     }
   ],
   "research": [
     {
       "category": "原著論文",
       "year": "2026",
+      "fiscalYear": "2026",
+      "title": "Segment Anything Modelを用いたクリックプロンプト型半自動領域抽出に基づく防護衣の破損面積計測",
+      "details": "高橋将斗, 布施 拓, 花田洸一, 木村愛夢, 安江憲治, 宮川 真, 野坂広樹, 郡 倫一\n日本放射線技術学会雑誌, 82(11)2026.",
+      "url": "https://www.jstage.jst.go.jp/article/jjrt/82/11/82_26-1705/_article/-char/ja/",
+      "linkLabel": "論文リンク",
+      "showLink": "表示",
+      "boldNames": "高橋将斗",
+      "underlineNames": "高橋将斗",
+      "photos": ""
+    },
+    {
+      "category": "原著論文",
+      "year": "2026",
       "title": "Respiratory-gating Reduces Motion Artifacts Due to Uterine Displacement in T2-weighted MR Imaging of the Female Pelvis.",
       "details": "Hironobu Ishikawa, Masahiko Monma, Yoshiyuki Ishimori, Kousaku Saotome, et al.\nMagnetic Resonance in Medical Sciences. 2026.",
-      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "url": "https://www.jstage.jst.go.jp/article/mrms/25/2/25_mp.2025-0065/_article",
       "fiscalYear": "2026",
       "highlights": "Kousaku Saotome",
       "boldNames": "Kousaku Saotome",
-      "underlineNames": "Kousaku Saotome"
+      "underlineNames": "Kousaku Saotome",
+      "showLink": "表示",
+      "linkLabel": "論文リンク"
+    },
+    {
+      "category": "原著論文",
+      "year": "2026",
+      "fiscalYear": "2026",
+      "title": "Effect of the Turbo Spin-Echo Factor on T2 Measurement Using the Multi-echo Turbo Spin-Echo Method: A Fast T2 Mapping Protocol ",
+      "details": "Norikazu Koori, Hiroki Kobayashi, Shohei Yamamoto, et al.（共著：M. Takahashi）\nApplied Magnetic Resonance, 57(10) 2026.",
+      "url": "https://link.springer.com/article/10.1007/s00723-026-01885-1",
+      "linkLabel": "論文リンク",
+      "showLink": "表示",
+      "boldNames": "M. Takahashi",
+      "underlineNames": "M. Takahashi",
+      "photos": ""
     },
     {
       "category": "原著論文",
@@ -125,7 +233,21 @@
       "fiscalYear": "2025",
       "highlights": "Masato Takahashi",
       "boldNames": "Masato Takahashi",
-      "underlineNames": "Masato Takahashi"
+      "underlineNames": "Masato Takahashi",
+      "showLink": "表示"
+    },
+    {
+      "category": "原著論文",
+      "year": "2026",
+      "fiscalYear": "2026",
+      "title": "Establishing discard criteria for lead aprons using deep learning-based quantification of defect area on X-ray fluoroscopic video ",
+      "details": "Koichi Hanada, Haruka Suzuki, Masato Takahashi, et al.\n Radiological Physics and Technology, 19 1089-1097 2026.",
+      "url": "https://link.springer.com/article/10.1007/s12194-026-01086-2",
+      "linkLabel": "論文リンク",
+      "showLink": "表示",
+      "boldNames": "Masato Takahashi",
+      "underlineNames": "Masato Takahashi",
+      "photos": ""
     },
     {
       "category": "原著論文",
@@ -136,7 +258,8 @@
       "fiscalYear": "2025",
       "highlights": "M. Takahashi",
       "boldNames": "M. Takahashi",
-      "underlineNames": "M. Takahashi"
+      "underlineNames": "M. Takahashi",
+      "showLink": "表示"
     },
     {
       "category": "原著論文",
@@ -147,7 +270,8 @@
       "fiscalYear": "2025",
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
-      "underlineNames": "五月女康作"
+      "underlineNames": "五月女康作",
+      "showLink": "表示"
     },
     {
       "category": "原著論文",
@@ -158,7 +282,8 @@
       "fiscalYear": "2025",
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
-      "underlineNames": "五月女康作"
+      "underlineNames": "五月女康作",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -169,7 +294,8 @@
       "fiscalYear": "2026",
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
-      "underlineNames": "高橋将斗"
+      "underlineNames": "高橋将斗",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -180,7 +306,8 @@
       "fiscalYear": "2025",
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
-      "underlineNames": "高橋将斗"
+      "underlineNames": "高橋将斗",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -191,7 +318,8 @@
       "fiscalYear": "2025",
       "highlights": "髙橋将斗",
       "boldNames": "髙橋将斗",
-      "underlineNames": "髙橋将斗"
+      "underlineNames": "髙橋将斗",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -202,7 +330,8 @@
       "fiscalYear": "2025",
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
-      "underlineNames": "高橋将斗"
+      "underlineNames": "高橋将斗",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -213,7 +342,8 @@
       "fiscalYear": "2025",
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
-      "underlineNames": "高橋将斗"
+      "underlineNames": "高橋将斗",
+      "showLink": "表示"
     },
     {
       "category": "学会発表・講演",
@@ -224,7 +354,8 @@
       "fiscalYear": "2025",
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
-      "underlineNames": "五月女康作"
+      "underlineNames": "五月女康作",
+      "showLink": "表示"
     },
     {
       "category": "その他・報告",
@@ -235,7 +366,8 @@
       "fiscalYear": "2025",
       "highlights": "Kousaku Saotome",
       "boldNames": "Kousaku Saotome",
-      "underlineNames": "Kousaku Saotome"
+      "underlineNames": "Kousaku Saotome",
+      "showLink": "表示"
     },
     {
       "category": "研究費・助成金",
@@ -246,46 +378,108 @@
       "fiscalYear": "2025",
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
-      "underlineNames": "五月女康作"
+      "underlineNames": "五月女康作",
+      "showLink": "表示"
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "type": "お知らせ",
+      "date": "2026-12-24",
+      "title": "第8回たんぽぽプロジェクト開催決定！",
+      "body": "第8回たんぽぽプロジェクトの開催が決定しました。\n開催予定日は、2027/3/11-3/13\n募集開始までしばしお待ちください。",
+      "summary": "",
+      "photos": "",
+      "url": "",
+      "linkLabel": "",
+      "id": "f83505fc-a27e-4d78-ba0e-0ce7264b9a97",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2026/8/31-9/02",
+      "type": "実施報告",
+      "date": "2026-09-16",
+      "title": "第7回たんぽぽプロジェクトの実施報告",
+      "body": "2026/8/31-9/2の3日間で第7回たんぽぽプロジェクトを開催（協賛：コニカミノルタ株式会社）しました。\n第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。",
+      "photos": "Tampopo/7-00832f66.jpg",
+      "url": "",
+      "linkLabel": "",
+      "id": "6d11670d81cb4856bd35bd0f004cc74d",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2026/3/15-3/17",
+      "type": "実施報告",
+      "date": "2026-03-31",
+      "title": "第6回たんぽぽプロジェクトの実施報告",
+      "body": "2026/3/15-3/17の3日間で第6回たんぽぽプロジェクトを開催（協賛：環境省）しました。\n第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。\n\n",
+      "photos": "Tampopo/6-7ebcf626.jpg",
+      "url": "",
+      "linkLabel": "",
+      "id": "20a5c8836df24779bdc34607433e8d15",
+      "showLink": "非表示"
+    }
+  ],
   "researchTopics": [
     {
       "title": "医用画像診断における新規ファントム開発",
       "english": "Phantom Development",
       "body": "X線・CT・MRIの研究で人体の代わりに用いるファントムを開発しています。従来のファントムの精度向上に加え、研究目的に合わせた新しいファントムの企画・試作・実験に取り組みます。",
-      "photos": "About/phantom.jpg"
+      "photos": "About/phantom.jpg",
+      "showLink": "非表示"
     },
     {
       "title": "運動の獲得に伴う脳機能変化の計測",
       "english": "Functional MRI & Motor Learning",
       "body": "新しい運動の獲得や運動機能の再獲得に伴う脳機能の変化を、functional MRIで捉える技術を研究しています。運動課題中の頭部の動きを制御し、再現性と正確性の高いMRI計測環境を構築するとともに、脳機能ネットワークの変化を調べます。",
-      "photos": "About/fMRI.jpg"
+      "photos": "About/fMRI.jpg",
+      "showLink": "非表示"
     },
     {
       "title": "AIを用いたMR画像の定量評価",
       "english": "AI & Quantitative MRI",
       "body": "深層学習を用いたMR画像の定量評価手法を開発しています。過去の研究テーマには、嚥下時Cine MRIの定量評価、頸部MRA MIP画像の画質改善、全身Dixon MR画像を用いた内臓脂肪計測があります。",
-      "photos": "About/swallowing.jpg"
+      "photos": "About/swallowing.jpg",
+      "showLink": "非表示"
     },
     {
       "title": "放射線の理解を広げる科学コミュニケーション",
       "english": "Radiation Science & Communication",
       "body": "医療と公衆の両方の場で、放射線に関する科学的な理解を広げ、根拠に基づく判断を支えるアプローチを研究しています。Tampopo Projectの募集や活動報告は専用ページで紹介します。",
-      "photos": "About/Tampopo.jpg"
+      "photos": "About/Tampopo.jpg",
+      "showLink": "非表示"
     }
   ],
   "alumni": [
     {
       "name": "吉田 遥",
       "year": "2025",
-      "course": ""
+      "course": "",
+      "showLink": "非表示"
     },
     {
-      "name": "青木 穂乃果",
+      "name": "青木 穂乃佳",
       "year": "2025",
-      "course": ""
+      "course": "",
+      "showLink": "非表示"
+    },
+    {
+      "name": "牧野 怜衣子",
+      "year": "2025",
+      "course": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "name": "大場　茜璃",
+      "year": "2024",
+      "course": "",
+      "englishName": "",
+      "institution": "福島県立医科大学",
+      "employer": "",
+      "image": "",
+      "photos": "",
+      "showLink": "非表示"
     }
   ],
   "publicationNote": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。",
@@ -293,9 +487,1425 @@
   "aboutPhotos": "",
   "memberPhotos": "",
   "researchPhotos": "",
-  "tanpopoPhotos": "",
+  "tanpopoPhotos": "Tampopo/1-bd041d4f.png",
   "newsPhotos": "",
   "contactPhotos": "",
-  "aboutHeaderImage": "About/phantom.jpg",
-  "tanpopoHeaderImage": "Tampopo/tampopo-header-v2.png"
+  "aboutHeaderImage": "",
+  "tanpopoHeaderImage": "Tampopo/tampopo-header-v2.png",
+  "theses": [
+    {
+      "year": "2026",
+      "title": "T1T2値の三次元位置依存性を評価できるファントムの作成",
+      "student": "松浦　彩恵",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2026",
+      "title": "手関節背屈運動の能動・受動・複合条件における脳賦活の比較― fMRIを用いた検討",
+      "student": "是枝　菜々美",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2026",
+      "title": "3種類の視覚的合図を用いた手の開閉運動イメージ中のfMRIにおける脳賦活の比較",
+      "student": "小川　琴子",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2026",
+      "title": "安静時Cine MR画像における舌骨描出に適した撮像条件の検討",
+      "student": "庄司　志紀",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "fMRIを用いた足関節背屈運動時の脳賦活における 再現性評価：ラン間およびセッション間再現性の検討",
+      "student": "大嶋　和磨",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "MOOLIおよびT2-prepベースのインラインT１マッピングを用いた広範囲T1値同時計測のための撮像パラメータ検討",
+      "student": "青木　穂乃佳",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "化粧品に含まれる黒酸化鉄のMRI検査中の発熱を 調べるための実験環境の構築",
+      "student": "牧野　怜衣子",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "安静時fMRIにおけるtopup補正が脳機能的結合に与える影響",
+      "student": "吉田　遥",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "MRIにおける深層学習を用いた画像再構成による影響",
+      "student": "大森　瑞季",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    },
+    {
+      "year": "2025",
+      "title": "深層学習を用いた嚥下時Cine MRIにおける咽頭運動の定量評価",
+      "student": "阿部　花音",
+      "institution": "",
+      "body": "",
+      "photos": "",
+      "showLink": "非表示"
+    }
+  ],
+  "instagramUrl": "https://www.instagram.com/saotomelab_official/",
+  "instagramText": "",
+  "contactInstitution": "茨城県立医療大学 保健医療学部 放射線技術科学科",
+  "contactAddress": "〒300-0394\n茨城県稲敷郡阿見町阿見4669番地2",
+  "contactMapQuery": "茨城県立医療大学 茨城県稲敷郡阿見町阿見4669-2",
+  "contactPeople": [
+    {
+      "name": "五月女 康作",
+      "role": "教授",
+      "email": "saotomeko@ipu.ac.jp"
+    },
+    {
+      "name": "高橋 将斗",
+      "role": "助教",
+      "email": "takahashima@ipu.ac.jp"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "title": "茨城県立医療大学",
+      "url": "https://www.ipu.ac.jp/",
+      "body": "大学公式ホームページ",
+      "showLink": "表示"
+    }
+  ],
+  "contactShowMap": "表示",
+  "relatedLinksShow": "表示",
+  "displayTexts": [
+    {
+      "page": "index",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "index",
+      "source": "五月女研究室",
+      "replacement": "五月女研究室"
+    },
+    {
+      "page": "index",
+      "source": "Saotome Laboratory",
+      "replacement": "Saotome Laboratory"
+    },
+    {
+      "page": "index",
+      "source": "News",
+      "replacement": "News"
+    },
+    {
+      "page": "index",
+      "source": "誕生日会（11月・12月生まれ）",
+      "replacement": "誕生日会（11月・12月生まれ）"
+    },
+    {
+      "page": "index",
+      "source": "第54回日本磁気共鳴医学会大会への参加報告",
+      "replacement": "第54回日本磁気共鳴医学会大会への参加報告"
+    },
+    {
+      "page": "index",
+      "source": "JSRT研究発表トレーニングキャンプ2026への参加報告",
+      "replacement": "JSRT研究発表トレーニングキャンプ2026への参加報告"
+    },
+    {
+      "page": "index",
+      "source": "第20回日本診療放射線学会への参加報告",
+      "replacement": "第20回日本診療放射線学会への参加報告"
+    },
+    {
+      "page": "index",
+      "source": "すべてのNewsを見る →",
+      "replacement": "すべてのNewsを見る →"
+    },
+    {
+      "page": "index",
+      "source": "FOLLOW OUR LAB",
+      "replacement": "FOLLOW OUR LAB"
+    },
+    {
+      "page": "index",
+      "source": "Instagramでも情報発信中",
+      "replacement": "Instagramでも情報発信中"
+    },
+    {
+      "page": "index",
+      "source": "@saotomelab_official ↗",
+      "replacement": "@saotomelab_official ↗"
+    },
+    {
+      "page": "about",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "about",
+      "source": "研究室紹介",
+      "replacement": "研究室紹介"
+    },
+    {
+      "page": "about",
+      "source": "About",
+      "replacement": "About"
+    },
+    {
+      "page": "about",
+      "source": "RESEARCH THEMES",
+      "replacement": "RESEARCH THEMES"
+    },
+    {
+      "page": "about",
+      "source": "主な研究内容",
+      "replacement": "主な研究内容"
+    },
+    {
+      "page": "about",
+      "source": "01",
+      "replacement": "01"
+    },
+    {
+      "page": "about",
+      "source": "Phantom Development",
+      "replacement": "Phantom Development"
+    },
+    {
+      "page": "about",
+      "source": "医用画像診断における新規ファントム開発",
+      "replacement": "医用画像診断における新規ファントム開発"
+    },
+    {
+      "page": "about",
+      "source": "X線・CT・MRIの研究で人体の代わりに用いるファントムを開発しています。従来のファントムの精度向上に加え、研究目的に合わせた新しいファントムの企画・試作・実験に取り組みます。",
+      "replacement": "X線・CT・MRIの研究で人体の代わりに用いるファントムを開発しています。従来のファントムの精度向上に加え、研究目的に合わせた新しいファントムの企画・試作・実験に取り組みます。"
+    },
+    {
+      "page": "about",
+      "source": "02",
+      "replacement": "02"
+    },
+    {
+      "page": "about",
+      "source": "Functional MRI & Motor Learning",
+      "replacement": "Functional MRI & Motor Learning"
+    },
+    {
+      "page": "about",
+      "source": "運動の獲得に伴う脳機能変化の計測",
+      "replacement": "運動の獲得に伴う脳機能変化の計測"
+    },
+    {
+      "page": "about",
+      "source": "新しい運動の獲得や運動機能の再獲得に伴う脳機能の変化を、functional MRIで捉える技術を研究しています。運動課題中の頭部の動きを制御し、再現性と正確性の高いMRI計測環境を構築するとともに、脳機能ネットワークの変化を調べます。",
+      "replacement": "新しい運動の獲得や運動機能の再獲得に伴う脳機能の変化を、functional MRIで捉える技術を研究しています。運動課題中の頭部の動きを制御し、再現性と正確性の高いMRI計測環境を構築するとともに、脳機能ネットワークの変化を調べます。"
+    },
+    {
+      "page": "about",
+      "source": "03",
+      "replacement": "03"
+    },
+    {
+      "page": "about",
+      "source": "AI & Quantitative MRI",
+      "replacement": "AI & Quantitative MRI"
+    },
+    {
+      "page": "about",
+      "source": "AIを用いたMR画像の定量評価",
+      "replacement": "AIを用いたMR画像の定量評価"
+    },
+    {
+      "page": "about",
+      "source": "深層学習を用いたMR画像の定量評価手法を開発しています。過去の研究テーマには、嚥下時Cine MRIの定量評価、頸部MRA MIP画像の画質改善、全身Dixon MR画像を用いた内臓脂肪計測があります。",
+      "replacement": "深層学習を用いたMR画像の定量評価手法を開発しています。過去の研究テーマには、嚥下時Cine MRIの定量評価、頸部MRA MIP画像の画質改善、全身Dixon MR画像を用いた内臓脂肪計測があります。"
+    },
+    {
+      "page": "about",
+      "source": "04",
+      "replacement": "04"
+    },
+    {
+      "page": "about",
+      "source": "Radiation Science & Communication",
+      "replacement": "Radiation Science & Communication"
+    },
+    {
+      "page": "about",
+      "source": "放射線の理解を広げる科学コミュニケーション",
+      "replacement": "放射線の理解を広げる科学コミュニケーション"
+    },
+    {
+      "page": "about",
+      "source": "医療と公衆の両方の場で、放射線に関する科学的な理解を広げ、根拠に基づく判断を支えるアプローチを研究しています。Tampopo Projectの募集や活動報告は専用ページで紹介します。",
+      "replacement": "医療と公衆の両方の場で、放射線に関する科学的な理解を広げ、根拠に基づく判断を支えるアプローチを研究しています。Tampopo Projectの募集や活動報告は専用ページで紹介します。"
+    },
+    {
+      "page": "about",
+      "source": "GRADUATION RESEARCH",
+      "replacement": "GRADUATION RESEARCH"
+    },
+    {
+      "page": "about",
+      "source": "年度別の卒業研究テーマ",
+      "replacement": "年度別の卒業研究テーマ"
+    },
+    {
+      "page": "about",
+      "source": "2026年度",
+      "replacement": "2026年度"
+    },
+    {
+      "page": "about",
+      "source": "T1T2値の三次元位置依存性を評価できるファントムの作成",
+      "replacement": "T1T2値の三次元位置依存性を評価できるファントムの作成"
+    },
+    {
+      "page": "about",
+      "source": "松浦　彩恵",
+      "replacement": "松浦　彩恵"
+    },
+    {
+      "page": "about",
+      "source": "手関節背屈運動の能動・受動・複合条件における脳賦活の比較― fMRIを用いた検討",
+      "replacement": "手関節背屈運動の能動・受動・複合条件における脳賦活の比較― fMRIを用いた検討"
+    },
+    {
+      "page": "about",
+      "source": "是枝　菜々美",
+      "replacement": "是枝　菜々美"
+    },
+    {
+      "page": "about",
+      "source": "3種類の視覚的合図を用いた手の開閉運動イメージ中のfMRIにおける脳賦活の比較",
+      "replacement": "3種類の視覚的合図を用いた手の開閉運動イメージ中のfMRIにおける脳賦活の比較"
+    },
+    {
+      "page": "about",
+      "source": "小川　琴子",
+      "replacement": "小川　琴子"
+    },
+    {
+      "page": "about",
+      "source": "安静時Cine MR画像における舌骨描出に適した撮像条件の検討",
+      "replacement": "安静時Cine MR画像における舌骨描出に適した撮像条件の検討"
+    },
+    {
+      "page": "about",
+      "source": "庄司　志紀",
+      "replacement": "庄司　志紀"
+    },
+    {
+      "page": "about",
+      "source": "2025年度",
+      "replacement": "2025年度"
+    },
+    {
+      "page": "about",
+      "source": "fMRIを用いた足関節背屈運動時の脳賦活における 再現性評価：ラン間およびセッション間再現性の検討",
+      "replacement": "fMRIを用いた足関節背屈運動時の脳賦活における 再現性評価：ラン間およびセッション間再現性の検討"
+    },
+    {
+      "page": "about",
+      "source": "大嶋　和磨",
+      "replacement": "大嶋　和磨"
+    },
+    {
+      "page": "about",
+      "source": "MOOLIおよびT2-prepベースのインラインT１マッピングを用いた広範囲T1値同時計測のための撮像パラメータ検討",
+      "replacement": "MOOLIおよびT2-prepベースのインラインT１マッピングを用いた広範囲T1値同時計測のための撮像パラメータ検討"
+    },
+    {
+      "page": "about",
+      "source": "青木　穂乃佳",
+      "replacement": "青木　穂乃佳"
+    },
+    {
+      "page": "about",
+      "source": "化粧品に含まれる黒酸化鉄のMRI検査中の発熱を 調べるための実験環境の構築",
+      "replacement": "化粧品に含まれる黒酸化鉄のMRI検査中の発熱を 調べるための実験環境の構築"
+    },
+    {
+      "page": "about",
+      "source": "牧野　怜衣子",
+      "replacement": "牧野　怜衣子"
+    },
+    {
+      "page": "about",
+      "source": "安静時fMRIにおけるtopup補正が脳機能的結合に与える影響",
+      "replacement": "安静時fMRIにおけるtopup補正が脳機能的結合に与える影響"
+    },
+    {
+      "page": "about",
+      "source": "吉田　遥",
+      "replacement": "吉田　遥"
+    },
+    {
+      "page": "about",
+      "source": "MRIにおける深層学習を用いた画像再構成による影響",
+      "replacement": "MRIにおける深層学習を用いた画像再構成による影響"
+    },
+    {
+      "page": "about",
+      "source": "大森　瑞季",
+      "replacement": "大森　瑞季"
+    },
+    {
+      "page": "about",
+      "source": "深層学習を用いた嚥下時Cine MRIにおける咽頭運動の定量評価",
+      "replacement": "深層学習を用いた嚥下時Cine MRIにおける咽頭運動の定量評価"
+    },
+    {
+      "page": "about",
+      "source": "阿部　花音",
+      "replacement": "阿部　花音"
+    },
+    {
+      "page": "member",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "member",
+      "source": "メンバー",
+      "replacement": "メンバー"
+    },
+    {
+      "page": "member",
+      "source": "Members",
+      "replacement": "Members"
+    },
+    {
+      "page": "member",
+      "source": "スタッフ",
+      "replacement": "スタッフ"
+    },
+    {
+      "page": "member",
+      "source": "Staff",
+      "replacement": "Staff"
+    },
+    {
+      "page": "member",
+      "source": "五月女　康作",
+      "replacement": "五月女　康作"
+    },
+    {
+      "page": "member",
+      "source": "教授",
+      "replacement": "教授"
+    },
+    {
+      "page": "member",
+      "source": "Saotome Kousaku",
+      "replacement": "Saotome Kousaku"
+    },
+    {
+      "page": "member",
+      "source": "プロフィール ↗",
+      "replacement": "プロフィール ↗"
+    },
+    {
+      "page": "member",
+      "source": "高橋　将斗",
+      "replacement": "高橋　将斗"
+    },
+    {
+      "page": "member",
+      "source": "助教",
+      "replacement": "助教"
+    },
+    {
+      "page": "member",
+      "source": "Takahashi Masato",
+      "replacement": "Takahashi Masato"
+    },
+    {
+      "page": "member",
+      "source": "大学院（博士後期）",
+      "replacement": "大学院（博士後期）"
+    },
+    {
+      "page": "member",
+      "source": "Doctoral Students",
+      "replacement": "Doctoral Students"
+    },
+    {
+      "page": "member",
+      "source": "髙橋　悠馬",
+      "replacement": "髙橋　悠馬"
+    },
+    {
+      "page": "member",
+      "source": "Takahashi Yuma",
+      "replacement": "Takahashi Yuma"
+    },
+    {
+      "page": "member",
+      "source": "D1",
+      "replacement": "D1"
+    },
+    {
+      "page": "member",
+      "source": "大学院（博士前期）",
+      "replacement": "大学院（博士前期）"
+    },
+    {
+      "page": "member",
+      "source": "Master’s Students",
+      "replacement": "Master’s Students"
+    },
+    {
+      "page": "member",
+      "source": "相山　優香",
+      "replacement": "相山　優香"
+    },
+    {
+      "page": "member",
+      "source": "Souyama　Yuka",
+      "replacement": "Souyama　Yuka"
+    },
+    {
+      "page": "member",
+      "source": "M2",
+      "replacement": "M2"
+    },
+    {
+      "page": "member",
+      "source": "高荒　愛結",
+      "replacement": "高荒　愛結"
+    },
+    {
+      "page": "member",
+      "source": "Takaara Ayu",
+      "replacement": "Takaara Ayu"
+    },
+    {
+      "page": "member",
+      "source": "大嶋　和磨",
+      "replacement": "大嶋　和磨"
+    },
+    {
+      "page": "member",
+      "source": "Ooshima Kazuma",
+      "replacement": "Ooshima Kazuma"
+    },
+    {
+      "page": "member",
+      "source": "M1",
+      "replacement": "M1"
+    },
+    {
+      "page": "member",
+      "source": "五明　琉成",
+      "replacement": "五明　琉成"
+    },
+    {
+      "page": "member",
+      "source": "Gomyo Ryusei",
+      "replacement": "Gomyo Ryusei"
+    },
+    {
+      "page": "member",
+      "source": "山﨑　大地",
+      "replacement": "山﨑　大地"
+    },
+    {
+      "page": "member",
+      "source": "Yamazaki Daichi",
+      "replacement": "Yamazaki Daichi"
+    },
+    {
+      "page": "member",
+      "source": "学部",
+      "replacement": "学部"
+    },
+    {
+      "page": "member",
+      "source": "Undergraduate Students",
+      "replacement": "Undergraduate Students"
+    },
+    {
+      "page": "member",
+      "source": "小川　琴子",
+      "replacement": "小川　琴子"
+    },
+    {
+      "page": "member",
+      "source": "Ogawa Kotoko",
+      "replacement": "Ogawa Kotoko"
+    },
+    {
+      "page": "member",
+      "source": "B4",
+      "replacement": "B4"
+    },
+    {
+      "page": "member",
+      "source": "是枝 菜々美",
+      "replacement": "是枝 菜々美"
+    },
+    {
+      "page": "member",
+      "source": "Koreeda Nanami",
+      "replacement": "Koreeda Nanami"
+    },
+    {
+      "page": "member",
+      "source": "松浦 彩恵",
+      "replacement": "松浦 彩恵"
+    },
+    {
+      "page": "member",
+      "source": "Matsuura Sae",
+      "replacement": "Matsuura Sae"
+    },
+    {
+      "page": "member",
+      "source": "庄司 志紀",
+      "replacement": "庄司 志紀"
+    },
+    {
+      "page": "member",
+      "source": "Syouji Shiki",
+      "replacement": "Syouji Shiki"
+    },
+    {
+      "page": "member",
+      "source": "ALUMNI",
+      "replacement": "ALUMNI"
+    },
+    {
+      "page": "member",
+      "source": "OB・OG（卒業年）",
+      "replacement": "OB・OG（卒業年）"
+    },
+    {
+      "page": "member",
+      "source": "2025年 卒業・修了",
+      "replacement": "2025年 卒業・修了"
+    },
+    {
+      "page": "member",
+      "source": "吉田 遥",
+      "replacement": "吉田 遥"
+    },
+    {
+      "page": "member",
+      "source": "青木 穂乃佳",
+      "replacement": "青木 穂乃佳"
+    },
+    {
+      "page": "member",
+      "source": "牧野 怜衣子",
+      "replacement": "牧野 怜衣子"
+    },
+    {
+      "page": "member",
+      "source": "2024年 卒業・修了",
+      "replacement": "2024年 卒業・修了"
+    },
+    {
+      "page": "member",
+      "source": "大場　茜璃",
+      "replacement": "大場　茜璃"
+    },
+    {
+      "page": "member",
+      "source": "福島県立医科大学",
+      "replacement": "福島県立医科大学"
+    },
+    {
+      "page": "research",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "research",
+      "source": "研究業績",
+      "replacement": "研究業績"
+    },
+    {
+      "page": "research",
+      "source": "Publications",
+      "replacement": "Publications"
+    },
+    {
+      "page": "research",
+      "source": "研究業績 / Publications",
+      "replacement": "研究業績 / Publications"
+    },
+    {
+      "page": "research",
+      "source": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。",
+      "replacement": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。"
+    },
+    {
+      "page": "research",
+      "source": "原著論文",
+      "replacement": "原著論文"
+    },
+    {
+      "page": "research",
+      "source": "学会発表・講演",
+      "replacement": "学会発表・講演"
+    },
+    {
+      "page": "research",
+      "source": "総説",
+      "replacement": "総説"
+    },
+    {
+      "page": "research",
+      "source": "著書",
+      "replacement": "著書"
+    },
+    {
+      "page": "research",
+      "source": "研究費・助成金",
+      "replacement": "研究費・助成金"
+    },
+    {
+      "page": "research",
+      "source": "その他・報告",
+      "replacement": "その他・報告"
+    },
+    {
+      "page": "research",
+      "source": "2026年度",
+      "replacement": "2026年度"
+    },
+    {
+      "page": "research",
+      "source": "掲載・発表年：2026年",
+      "replacement": "掲載・発表年：2026年"
+    },
+    {
+      "page": "research",
+      "source": "Respiratory-gating Reduces Motion Artifacts Due to Uterine Displacement in T2-weighted MR Imaging of the Female Pelvis.",
+      "replacement": "Respiratory-gating Reduces Motion Artifacts Due to Uterine Displacement in T2-weighted MR Imaging of the Female Pelvis."
+    },
+    {
+      "page": "research",
+      "source": "Hironobu Ishikawa, Masahiko Monma, Yoshiyuki Ishimori,",
+      "replacement": "Hironobu Ishikawa, Masahiko Monma, Yoshiyuki Ishimori,"
+    },
+    {
+      "page": "research",
+      "source": "Kousaku Saotome",
+      "replacement": "Kousaku Saotome"
+    },
+    {
+      "page": "research",
+      "source": ", et al.",
+      "replacement": ", et al."
+    },
+    {
+      "page": "research",
+      "source": "Magnetic Resonance in Medical Sciences. 2026.",
+      "replacement": "Magnetic Resonance in Medical Sciences. 2026."
+    },
+    {
+      "page": "research",
+      "source": "詳細 ↗",
+      "replacement": "詳細 ↗"
+    },
+    {
+      "page": "research",
+      "source": "2025年度",
+      "replacement": "2025年度"
+    },
+    {
+      "page": "research",
+      "source": "掲載・発表年：2025年",
+      "replacement": "掲載・発表年：2025年"
+    },
+    {
+      "page": "research",
+      "source": "Automatic measurement of pharyngeal contraction ratio during deglutition using 2D cine MRI with deep learning: A pilot study.",
+      "replacement": "Automatic measurement of pharyngeal contraction ratio during deglutition using 2D cine MRI with deep learning: A pilot study."
+    },
+    {
+      "page": "research",
+      "source": "Masato Takahashi",
+      "replacement": "Masato Takahashi"
+    },
+    {
+      "page": "research",
+      "source": ", Naoka Miyamoto, Norikazu Koori, et al.",
+      "replacement": ", Naoka Miyamoto, Norikazu Koori, et al."
+    },
+    {
+      "page": "research",
+      "source": "Radiological Physics and Technology. 2025.",
+      "replacement": "Radiological Physics and Technology. 2025."
+    },
+    {
+      "page": "research",
+      "source": "Patient-specific dose estimation considering subject thickness with an RGB-D camera: A phantom study.",
+      "replacement": "Patient-specific dose estimation considering subject thickness with an RGB-D camera: A phantom study."
+    },
+    {
+      "page": "research",
+      "source": "K. Yasue, H. Fuse, Y. Nakazawa, et al.（共著：",
+      "replacement": "K. Yasue, H. Fuse, Y. Nakazawa, et al.（共著："
+    },
+    {
+      "page": "research",
+      "source": "M. Takahashi",
+      "replacement": "M. Takahashi"
+    },
+    {
+      "page": "research",
+      "source": "）",
+      "replacement": "）"
+    },
+    {
+      "page": "research",
+      "source": "Radiography. 31(6), 103181, 2025.",
+      "replacement": "Radiography. 31(6), 103181, 2025."
+    },
+    {
+      "page": "research",
+      "source": "外傷全身CTにおける上肢挙上困難例に対するdual-energy CTの有用性の検討",
+      "replacement": "外傷全身CTにおける上肢挙上困難例に対するdual-energy CTの有用性の検討"
+    },
+    {
+      "page": "research",
+      "source": "田代雅実、田中善啓、深谷理人、塩田翔一、",
+      "replacement": "田代雅実、田中善啓、深谷理人、塩田翔一、"
+    },
+    {
+      "page": "research",
+      "source": "五月女康作",
+      "replacement": "五月女康作"
+    },
+    {
+      "page": "research",
+      "source": "、山品博子",
+      "replacement": "、山品博子"
+    },
+    {
+      "page": "research",
+      "source": "日本臨床救急医学会雑誌. 28(1), 41–47, 2025.",
+      "replacement": "日本臨床救急医学会雑誌. 28(1), 41–47, 2025."
+    },
+    {
+      "page": "research",
+      "source": "植込み型デバイスや体内留置金属を有する患者のMRI検査を行う体制の国内実態調査",
+      "replacement": "植込み型デバイスや体内留置金属を有する患者のMRI検査を行う体制の国内実態調査"
+    },
+    {
+      "page": "research",
+      "source": "、矢部邦宏、森田康祐、ほか",
+      "replacement": "、矢部邦宏、森田康祐、ほか"
+    },
+    {
+      "page": "research",
+      "source": "日本放射線技術学会雑誌. 81(6), 2025.",
+      "replacement": "日本放射線技術学会雑誌. 81(6), 2025."
+    },
+    {
+      "page": "research",
+      "source": "局所コントラスト補正によるUltra-short TE MR画像における肺結節検出性能の改善",
+      "replacement": "局所コントラスト補正によるUltra-short TE MR画像における肺結節検出性能の改善"
+    },
+    {
+      "page": "research",
+      "source": "高橋将斗",
+      "replacement": "高橋将斗"
+    },
+    {
+      "page": "research",
+      "source": "の登録業績",
+      "replacement": "の登録業績"
+    },
+    {
+      "page": "research",
+      "source": "第16回呼吸機能イメージング研究会学術集会, 2026.",
+      "replacement": "第16回呼吸機能イメージング研究会学術集会, 2026."
+    },
+    {
+      "page": "research",
+      "source": "X線透視動画による深層学習を用いた放射線防護衣の破損面積の算出および破損部位における線量評価",
+      "replacement": "X線透視動画による深層学習を用いた放射線防護衣の破損面積の算出および破損部位における線量評価"
+    },
+    {
+      "page": "research",
+      "source": "第53回日本放射線技術学会秋季学術大会, 2025.",
+      "replacement": "第53回日本放射線技術学会秋季学術大会, 2025."
+    },
+    {
+      "page": "research",
+      "source": "全身Dixon MRIにおける脂肪体積計測手法の改良",
+      "replacement": "全身Dixon MRIにおける脂肪体積計測手法の改良"
+    },
+    {
+      "page": "research",
+      "source": "髙橋将斗",
+      "replacement": "髙橋将斗"
+    },
+    {
+      "page": "research",
+      "source": "、野村行弘、花岡昇平、竹永智美、根本充貴、吉川健啓",
+      "replacement": "、野村行弘、花岡昇平、竹永智美、根本充貴、吉川健啓"
+    },
+    {
+      "page": "research",
+      "source": "第44回日本医用画像工学会大会, 2025.",
+      "replacement": "第44回日本医用画像工学会大会, 2025."
+    },
+    {
+      "page": "research",
+      "source": "深層学習を用いた嚥下時Cine MRIにおける咽頭気道腔の自動抽出",
+      "replacement": "深層学習を用いた嚥下時Cine MRIにおける咽頭気道腔の自動抽出"
+    },
+    {
+      "page": "research",
+      "source": "第43回茨城県診療放射線技師学術大会, 2025.",
+      "replacement": "第43回茨城県診療放射線技師学術大会, 2025."
+    },
+    {
+      "page": "research",
+      "source": "深層学習を用いたCine MRIにおける前立腺領域の自動抽出",
+      "replacement": "深層学習を用いたCine MRIにおける前立腺領域の自動抽出"
+    },
+    {
+      "page": "research",
+      "source": "膀胱の幾何学的特徴が女性骨盤T2強調画像に与える影響",
+      "replacement": "膀胱の幾何学的特徴が女性骨盤T2強調画像に与える影響"
+    },
+    {
+      "page": "research",
+      "source": "石川寛延、",
+      "replacement": "石川寛延、"
+    },
+    {
+      "page": "research",
+      "source": "、清野真也、遊佐雅徳、石森佳幸、門間正彦、伊藤浩",
+      "replacement": "、清野真也、遊佐雅徳、石森佳幸、門間正彦、伊藤浩"
+    },
+    {
+      "page": "research",
+      "source": "日本放射線技術学会総会学術大会予稿集. 81回, 302–303, 2025.",
+      "replacement": "日本放射線技術学会総会学術大会予稿集. 81回, 302–303, 2025."
+    },
+    {
+      "page": "research",
+      "source": "掲載内容を準備しています。",
+      "replacement": "掲載内容を準備しています。"
+    },
+    {
+      "page": "research",
+      "source": "ロボットによる拡張フィードバックを用いたトレーニング効果の運動学習理論からの解明",
+      "replacement": "ロボットによる拡張フィードバックを用いたトレーニング効果の運動学習理論からの解明"
+    },
+    {
+      "page": "research",
+      "source": "の登録研究課題",
+      "replacement": "の登録研究課題"
+    },
+    {
+      "page": "research",
+      "source": "研究期間：2025–2029年。",
+      "replacement": "研究期間：2025–2029年。"
+    },
+    {
+      "page": "research",
+      "source": "Correction: Behavioural changes in high school students and their parents, following their participation in seminars on discrimination and prejudice regarding radiation exposure: a qualitative study on the 'GU-GU-RU' project.",
+      "replacement": "Correction: Behavioural changes in high school students and their parents, following their participation in seminars on discrimination and prejudice regarding radiation exposure: a qualitative study on the 'GU-GU-RU' project."
+    },
+    {
+      "page": "research",
+      "source": "Isamu Amir, Naomi Ito, Takashi Ohba, Fumi Naritomi,",
+      "replacement": "Isamu Amir, Naomi Ito, Takashi Ohba, Fumi Naritomi,"
+    },
+    {
+      "page": "research",
+      "source": "BMC Public Health. 25(1), 4215, 2025. 訂正記事。",
+      "replacement": "BMC Public Health. 25(1), 4215, 2025. 訂正記事。"
+    },
+    {
+      "page": "research",
+      "source": "五月女 康作 researchmap ↗",
+      "replacement": "五月女 康作 researchmap ↗"
+    },
+    {
+      "page": "research",
+      "source": "高橋 将斗 researchmap ↗",
+      "replacement": "高橋 将斗 researchmap ↗"
+    },
+    {
+      "page": "tanpopo",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "tanpopo",
+      "source": "たんぽぽプロジェクト",
+      "replacement": "たんぽぽプロジェクト"
+    },
+    {
+      "page": "tanpopo",
+      "source": "Tampopo Project",
+      "replacement": "Tampopo Project"
+    },
+    {
+      "page": "tanpopo",
+      "source": "ABOUT THE PROJECT",
+      "replacement": "ABOUT THE PROJECT"
+    },
+    {
+      "page": "tanpopo",
+      "source": "たんぽぽプロジェクトとは",
+      "replacement": "たんぽぽプロジェクトとは"
+    },
+    {
+      "page": "tanpopo",
+      "source": "福島県外の現在の中高生世代が、将来、福島県出身者とともにライフイベント（交友・結婚・出産）を迎えるとき、他の世代の意見や非科学的主張に惑わされず、自らの知識で考え、主張できるようになるための放射線リスクコミュニケーションを構築するプロジェクトです。",
+      "replacement": "福島県外の現在の中高生世代が、将来、福島県出身者とともにライフイベント（交友・結婚・出産）を迎えるとき、他の世代の意見や非科学的主張に惑わされず、自らの知識で考え、主張できるようになるための放射線リスクコミュニケーションを構築するプロジェクトです。"
+    },
+    {
+      "page": "tanpopo",
+      "source": "ACTIVITIES & INFORMATION",
+      "replacement": "ACTIVITIES & INFORMATION"
+    },
+    {
+      "page": "tanpopo",
+      "source": "募集・活動報告",
+      "replacement": "募集・活動報告"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026/8/31-9/02年度",
+      "replacement": "2026/8/31-9/02年度"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026/3/15-3/17年度",
+      "replacement": "2026/3/15-3/17年度"
+    },
+    {
+      "page": "tanpopo",
+      "source": "実施報告",
+      "replacement": "実施報告"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026-09-16",
+      "replacement": "2026-09-16"
+    },
+    {
+      "page": "tanpopo",
+      "source": "第6回たんぽぽプロジェクトの実施報告",
+      "replacement": "第6回たんぽぽプロジェクトの実施報告"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026/8/31-9/2の3日間で第7回たんぽぽプロジェクトを開催（協賛：コニカミノルタ株式会社）しました。",
+      "replacement": "2026/8/31-9/2の3日間で第7回たんぽぽプロジェクトを開催（協賛：コニカミノルタ株式会社）しました。"
+    },
+    {
+      "page": "tanpopo",
+      "source": "第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。",
+      "replacement": "第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。"
+    },
+    {
+      "page": "tanpopo",
+      "source": "詳細はこちら →",
+      "replacement": "詳細はこちら →"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026-03-31",
+      "replacement": "2026-03-31"
+    },
+    {
+      "page": "tanpopo",
+      "source": "2026/3/15-3/17の3日間で第6回たんぽぽプロジェクトを開催（協賛：環境省）しました。",
+      "replacement": "2026/3/15-3/17の3日間で第6回たんぽぽプロジェクトを開催（協賛：環境省）しました。"
+    },
+    {
+      "page": "news",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "news",
+      "source": "お知らせ",
+      "replacement": "お知らせ"
+    },
+    {
+      "page": "news",
+      "source": "News",
+      "replacement": "News"
+    },
+    {
+      "page": "news",
+      "source": "2026-12-04",
+      "replacement": "2026-12-04"
+    },
+    {
+      "page": "news",
+      "source": "誕生日会（11月・12月生まれ）",
+      "replacement": "誕生日会（11月・12月生まれ）"
+    },
+    {
+      "page": "news",
+      "source": "11月誕生日の庄司さん（B4）と12月誕生日の大嶋くん（M1）の誕生日会を開催しました。",
+      "replacement": "11月誕生日の庄司さん（B4）と12月誕生日の大嶋くん（M1）の誕生日会を開催しました。"
+    },
+    {
+      "page": "news",
+      "source": "2026-10-16",
+      "replacement": "2026-10-16"
+    },
+    {
+      "page": "news",
+      "source": "第54回日本磁気共鳴医学会大会への参加報告",
+      "replacement": "第54回日本磁気共鳴医学会大会への参加報告"
+    },
+    {
+      "page": "news",
+      "source": "城山ホテル（鹿児島県）で開催された第54回日本磁気共鳴医学会大会に五月女教授・高橋助教・M1の大嶋、五明、山崎が参加しました。学会では、五月女教授の指導の下、M１の3人が学生スタッフとして学会運営補助を行いました。また，高橋助教が，「マルチスケール画像強調処理による深層学習を用いた胸部UTE MR画像における肺結節検出の改善」というテーマで口述発表を行いました。",
+      "replacement": "城山ホテル（鹿児島県）で開催された第54回日本磁気共鳴医学会大会に五月女教授・高橋助教・M1の大嶋、五明、山崎が参加しました。学会では、五月女教授の指導の下、M１の3人が学生スタッフとして学会運営補助を行いました。また，高橋助教が，「マルチスケール画像強調処理による深層学習を用いた胸部UTE MR画像における肺結節検出の改善」というテーマで口述発表を行いました。"
+    },
+    {
+      "page": "news",
+      "source": "2026-09-12",
+      "replacement": "2026-09-12"
+    },
+    {
+      "page": "news",
+      "source": "JSRT研究発表トレーニングキャンプ2026への参加報告",
+      "replacement": "JSRT研究発表トレーニングキャンプ2026への参加報告"
+    },
+    {
+      "page": "news",
+      "source": "マホロバ・マインズ（神奈川県）で開催されたJSRT研究発表トレーニングキャンプ2026に五月女教授とB4の是枝が参加しました。",
+      "replacement": "マホロバ・マインズ（神奈川県）で開催されたJSRT研究発表トレーニングキャンプ2026に五月女教授とB4の是枝が参加しました。"
+    },
+    {
+      "page": "news",
+      "source": "2026-09-05",
+      "replacement": "2026-09-05"
+    },
+    {
+      "page": "news",
+      "source": "第20回日本診療放射線学会への参加報告",
+      "replacement": "第20回日本診療放射線学会への参加報告"
+    },
+    {
+      "page": "news",
+      "source": "つくば国際展示場（茨城県）で開催された第20回日本診療放射線学会に五月女教授・高橋助教・M1の大嶋、B4の庄司が参加しました。学会では、大嶋君が「fMRI を用いた足関節背屈運動時の脳賦活における再現性評価：ラン間および 1 時間間隔を空けたセッション間再現性の検討」、庄司さんが「3Dプリンタ製鋳型と超軟質ポリウレタンを用いたCRL計測実習用超音波ファントムの試作 」というテーマでポスター発表を行いました。また、大嶋くんが「ヤングチャレンジ賞」を受賞いたしました。",
+      "replacement": "つくば国際展示場（茨城県）で開催された第20回日本診療放射線学会に五月女教授・高橋助教・M1の大嶋、B4の庄司が参加しました。学会では、大嶋君が「fMRI を用いた足関節背屈運動時の脳賦活における再現性評価：ラン間および 1 時間間隔を空けたセッション間再現性の検討」、庄司さんが「3Dプリンタ製鋳型と超軟質ポリウレタンを用いたCRL計測実習用超音波ファントムの試作 」というテーマでポスター発表を行いました。また、大嶋くんが「ヤングチャレンジ賞」を受賞いたしました。"
+    },
+    {
+      "page": "contact",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "contact",
+      "source": "お問い合わせ",
+      "replacement": "お問い合わせ"
+    },
+    {
+      "page": "contact",
+      "source": "Contact",
+      "replacement": "Contact"
+    },
+    {
+      "page": "contact",
+      "source": "GET IN TOUCH",
+      "replacement": "GET IN TOUCH"
+    },
+    {
+      "page": "contact",
+      "source": "研究内容や共同研究などのお問い合わせは、下記の各教員へメールでご連絡ください。",
+      "replacement": "研究内容や共同研究などのお問い合わせは、下記の各教員へメールでご連絡ください。"
+    },
+    {
+      "page": "contact",
+      "source": "所在地 / Access",
+      "replacement": "所在地 / Access"
+    },
+    {
+      "page": "contact",
+      "source": "茨城県立医療大学 保健医療学部 放射線技術科学科",
+      "replacement": "茨城県立医療大学 保健医療学部 放射線技術科学科"
+    },
+    {
+      "page": "contact",
+      "source": "〒300-0394",
+      "replacement": "〒300-0394"
+    },
+    {
+      "page": "contact",
+      "source": "茨城県稲敷郡阿見町阿見4669番地2",
+      "replacement": "茨城県稲敷郡阿見町阿見4669番地2"
+    },
+    {
+      "page": "contact",
+      "source": "Google マップで開く ↗",
+      "replacement": "Google マップで開く ↗"
+    },
+    {
+      "page": "contact",
+      "source": "教員への連絡 / Email",
+      "replacement": "教員への連絡 / Email"
+    },
+    {
+      "page": "contact",
+      "source": "教授",
+      "replacement": "教授"
+    },
+    {
+      "page": "contact",
+      "source": "五月女 康作",
+      "replacement": "五月女 康作"
+    },
+    {
+      "page": "contact",
+      "source": "saotomeko@ipu.ac.jp",
+      "replacement": "saotomeko@ipu.ac.jp"
+    },
+    {
+      "page": "contact",
+      "source": "助教",
+      "replacement": "助教"
+    },
+    {
+      "page": "contact",
+      "source": "高橋 将斗",
+      "replacement": "高橋 将斗"
+    },
+    {
+      "page": "contact",
+      "source": "takahashima@ipu.ac.jp",
+      "replacement": "takahashima@ipu.ac.jp"
+    },
+    {
+      "page": "contact",
+      "source": "RELATED LINKS",
+      "replacement": "RELATED LINKS"
+    },
+    {
+      "page": "contact",
+      "source": "関連リンク",
+      "replacement": "関連リンク"
+    },
+    {
+      "page": "contact",
+      "source": "茨城県立医療大学",
+      "replacement": "茨城県立医療大学"
+    },
+    {
+      "page": "contact",
+      "source": "↗",
+      "replacement": "↗"
+    },
+    {
+      "page": "contact",
+      "source": "大学公式ホームページ",
+      "replacement": "大学公式ホームページ"
+    },
+    {
+      "page": "共通",
+      "source": "Home | 五月女研究室",
+      "replacement": "Home | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "五月女研究室",
+      "replacement": "五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "SAOTOME LABORATORY",
+      "replacement": "SAOTOME LABORATORY"
+    },
+    {
+      "page": "共通",
+      "source": "ホーム",
+      "replacement": "ホーム"
+    },
+    {
+      "page": "共通",
+      "source": "Home",
+      "replacement": "Home"
+    },
+    {
+      "page": "共通",
+      "source": "研究室紹介",
+      "replacement": "研究室紹介"
+    },
+    {
+      "page": "共通",
+      "source": "About",
+      "replacement": "About"
+    },
+    {
+      "page": "共通",
+      "source": "メンバー",
+      "replacement": "メンバー"
+    },
+    {
+      "page": "共通",
+      "source": "Members",
+      "replacement": "Members"
+    },
+    {
+      "page": "共通",
+      "source": "研究業績",
+      "replacement": "研究業績"
+    },
+    {
+      "page": "共通",
+      "source": "Publications",
+      "replacement": "Publications"
+    },
+    {
+      "page": "共通",
+      "source": "たんぽぽプロジェクト",
+      "replacement": "たんぽぽプロジェクト"
+    },
+    {
+      "page": "共通",
+      "source": "Tampopo Project",
+      "replacement": "Tampopo Project"
+    },
+    {
+      "page": "共通",
+      "source": "お知らせ",
+      "replacement": "お知らせ"
+    },
+    {
+      "page": "共通",
+      "source": "News",
+      "replacement": "News"
+    },
+    {
+      "page": "共通",
+      "source": "お問い合わせ",
+      "replacement": "お問い合わせ"
+    },
+    {
+      "page": "共通",
+      "source": "Contact",
+      "replacement": "Contact"
+    },
+    {
+      "page": "共通",
+      "source": "読み込み中…",
+      "replacement": "読み込み中…"
+    },
+    {
+      "page": "共通",
+      "source": "© Saotome Laboratory",
+      "replacement": "© Saotome Laboratory"
+    },
+    {
+      "page": "共通",
+      "source": "編集画面",
+      "replacement": "編集画面"
+    },
+    {
+      "page": "共通",
+      "source": "About | 五月女研究室",
+      "replacement": "About | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "Members | 五月女研究室",
+      "replacement": "Members | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "Publications | 五月女研究室",
+      "replacement": "Publications | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "Tampopo Project | 五月女研究室",
+      "replacement": "Tampopo Project | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "News | 五月女研究室",
+      "replacement": "News | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "Contact | 五月女研究室",
+      "replacement": "Contact | 五月女研究室"
+    },
+    {
+      "page": "共通",
+      "source": "詳細はこちら →",
+      "replacement": "詳細はこちら →"
+    },
+    {
+      "page": "共通",
+      "source": "← 募集・活動報告の一覧へ",
+      "replacement": "← 募集・活動報告の一覧へ"
+    },
+    {
+      "page": "共通",
+      "source": "関連ページはこちら",
+      "replacement": "関連ページはこちら"
+    },
+    {
+      "page": "共通",
+      "source": "募集・活動報告",
+      "replacement": "募集・活動報告"
+    },
+    {
+      "page": "共通",
+      "source": "たんぽぽプロジェクトとは",
+      "replacement": "たんぽぽプロジェクトとは"
+    }
+  ],
+  "displayTextsPhotos": "",
+  "homeNewsShowLink": "表示",
+  "homeNewsLinkLabel": "すべてのNewsを見る",
+  "instagramShowLink": "表示",
+  "instagramLinkLabel": "@saotomelab_official"
 }

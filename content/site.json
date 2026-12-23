@@ -1,0 +1,301 @@
+{
+  "siteTitle": "五月女研究室",
+  "headline": "五月女研究室",
+  "intro": "Saotome Laboratory",
+  "about": "",
+  "tanpopo": "",
+  "contact": "",
+  "news": [],
+  "members": [
+    {
+      "name": "五月女 康作",
+      "role": "教授",
+      "group": "スタッフ",
+      "description": "",
+      "image": "Member/saotome.png",
+      "url": "https://researchmap.jp/sao-lab"
+    },
+    {
+      "name": "高橋 将斗",
+      "role": "助教",
+      "group": "スタッフ",
+      "description": "",
+      "image": "Member/takahashi.jpg",
+      "url": "https://researchmap.jp/takahashima"
+    },
+    {
+      "name": "髙橋 悠馬",
+      "role": "D1",
+      "group": "博士後期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "相山 優香",
+      "role": "M2",
+      "group": "博士前期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "高荒 愛結",
+      "role": "M2",
+      "group": "博士前期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "大嶋 和磨",
+      "role": "M1",
+      "group": "博士前期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "五明 琉成",
+      "role": "M1",
+      "group": "博士前期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "山﨑 大地",
+      "role": "M1",
+      "group": "博士前期課程",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "小川 琴子",
+      "role": "B4",
+      "group": "学部生",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "是枝 菜々美",
+      "role": "B4",
+      "group": "学部生",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "松浦 彩恵",
+      "role": "B4",
+      "group": "学部生",
+      "description": "",
+      "image": "",
+      "url": ""
+    },
+    {
+      "name": "庄司 志紀",
+      "role": "B4",
+      "group": "学部生",
+      "description": "",
+      "image": "",
+      "url": ""
+    }
+  ],
+  "research": [
+    {
+      "category": "原著論文",
+      "year": "2026",
+      "title": "Respiratory-gating Reduces Motion Artifacts Due to Uterine Displacement in T2-weighted MR Imaging of the Female Pelvis.",
+      "details": "Hironobu Ishikawa, Masahiko Monma, Yoshiyuki Ishimori, Kousaku Saotome, et al.\nMagnetic Resonance in Medical Sciences. 2026.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "fiscalYear": "2026",
+      "highlights": "Kousaku Saotome",
+      "boldNames": "Kousaku Saotome",
+      "underlineNames": "Kousaku Saotome"
+    },
+    {
+      "category": "原著論文",
+      "year": "2025",
+      "title": "Automatic measurement of pharyngeal contraction ratio during deglutition using 2D cine MRI with deep learning: A pilot study.",
+      "details": "Masato Takahashi, Naoka Miyamoto, Norikazu Koori, et al.\nRadiological Physics and Technology. 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "Masato Takahashi",
+      "boldNames": "Masato Takahashi",
+      "underlineNames": "Masato Takahashi"
+    },
+    {
+      "category": "原著論文",
+      "year": "2025",
+      "title": "Patient-specific dose estimation considering subject thickness with an RGB-D camera: A phantom study.",
+      "details": "K. Yasue, H. Fuse, Y. Nakazawa, et al.（共著：M. Takahashi）\nRadiography. 31(6), 103181, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "M. Takahashi",
+      "boldNames": "M. Takahashi",
+      "underlineNames": "M. Takahashi"
+    },
+    {
+      "category": "原著論文",
+      "year": "2025",
+      "title": "外傷全身CTにおける上肢挙上困難例に対するdual-energy CTの有用性の検討",
+      "details": "田代雅実、田中善啓、深谷理人、塩田翔一、五月女康作、山品博子\n日本臨床救急医学会雑誌. 28(1), 41–47, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "fiscalYear": "2025",
+      "highlights": "五月女康作",
+      "boldNames": "五月女康作",
+      "underlineNames": "五月女康作"
+    },
+    {
+      "category": "原著論文",
+      "year": "2025",
+      "title": "植込み型デバイスや体内留置金属を有する患者のMRI検査を行う体制の国内実態調査",
+      "details": "五月女康作、矢部邦宏、森田康祐、ほか\n日本放射線技術学会雑誌. 81(6), 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502244991168553",
+      "fiscalYear": "2025",
+      "highlights": "五月女康作",
+      "boldNames": "五月女康作",
+      "underlineNames": "五月女康作"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2026",
+      "title": "局所コントラスト補正によるUltra-short TE MR画像における肺結節検出性能の改善",
+      "details": "高橋将斗の登録業績\n第16回呼吸機能イメージング研究会学術集会, 2026.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2026",
+      "highlights": "高橋将斗",
+      "boldNames": "高橋将斗",
+      "underlineNames": "高橋将斗"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "title": "X線透視動画による深層学習を用いた放射線防護衣の破損面積の算出および破損部位における線量評価",
+      "details": "高橋将斗の登録業績\n第53回日本放射線技術学会秋季学術大会, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "高橋将斗",
+      "boldNames": "高橋将斗",
+      "underlineNames": "高橋将斗"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "title": "全身Dixon MRIにおける脂肪体積計測手法の改良",
+      "details": "髙橋将斗、野村行弘、花岡昇平、竹永智美、根本充貴、吉川健啓\n第44回日本医用画像工学会大会, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "髙橋将斗",
+      "boldNames": "髙橋将斗",
+      "underlineNames": "髙橋将斗"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "title": "深層学習を用いた嚥下時Cine MRIにおける咽頭気道腔の自動抽出",
+      "details": "高橋将斗の登録業績\n第43回茨城県診療放射線技師学術大会, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "高橋将斗",
+      "boldNames": "高橋将斗",
+      "underlineNames": "高橋将斗"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "title": "深層学習を用いたCine MRIにおける前立腺領域の自動抽出",
+      "details": "高橋将斗の登録業績\n第43回茨城県診療放射線技師学術大会, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202301021249212798",
+      "fiscalYear": "2025",
+      "highlights": "高橋将斗",
+      "boldNames": "高橋将斗",
+      "underlineNames": "高橋将斗"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "title": "膀胱の幾何学的特徴が女性骨盤T2強調画像に与える影響",
+      "details": "石川寛延、五月女康作、清野真也、遊佐雅徳、石森佳幸、門間正彦、伊藤浩\n日本放射線技術学会総会学術大会予稿集. 81回, 302–303, 2025.",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "fiscalYear": "2025",
+      "highlights": "五月女康作",
+      "boldNames": "五月女康作",
+      "underlineNames": "五月女康作"
+    },
+    {
+      "category": "その他・報告",
+      "year": "2025",
+      "title": "Correction: Behavioural changes in high school students and their parents, following their participation in seminars on discrimination and prejudice regarding radiation exposure: a qualitative study on the 'GU-GU-RU' project.",
+      "details": "Isamu Amir, Naomi Ito, Takashi Ohba, Fumi Naritomi, Kousaku Saotome, et al.\nBMC Public Health. 25(1), 4215, 2025. 訂正記事。",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "fiscalYear": "2025",
+      "highlights": "Kousaku Saotome",
+      "boldNames": "Kousaku Saotome",
+      "underlineNames": "Kousaku Saotome"
+    },
+    {
+      "category": "研究費・助成金",
+      "year": "2025",
+      "title": "ロボットによる拡張フィードバックを用いたトレーニング効果の運動学習理論からの解明",
+      "details": "五月女康作の登録研究課題\n研究期間：2025–2029年。",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201001691240085",
+      "fiscalYear": "2025",
+      "highlights": "五月女康作",
+      "boldNames": "五月女康作",
+      "underlineNames": "五月女康作"
+    }
+  ],
+  "projects": [],
+  "researchTopics": [
+    {
+      "title": "医用画像診断における新規ファントム開発",
+      "english": "Phantom Development",
+      "body": "X線・CT・MRIの研究で人体の代わりに用いるファントムを開発しています。従来のファントムの精度向上に加え、研究目的に合わせた新しいファントムの企画・試作・実験に取り組みます。",
+      "photos": "About/phantom.jpg"
+    },
+    {
+      "title": "運動の獲得に伴う脳機能変化の計測",
+      "english": "Functional MRI & Motor Learning",
+      "body": "新しい運動の獲得や運動機能の再獲得に伴う脳機能の変化を、functional MRIで捉える技術を研究しています。運動課題中の頭部の動きを制御し、再現性と正確性の高いMRI計測環境を構築するとともに、脳機能ネットワークの変化を調べます。",
+      "photos": "About/fMRI.jpg"
+    },
+    {
+      "title": "AIを用いたMR画像の定量評価",
+      "english": "AI & Quantitative MRI",
+      "body": "深層学習を用いたMR画像の定量評価手法を開発しています。過去の研究テーマには、嚥下時Cine MRIの定量評価、頸部MRA MIP画像の画質改善、全身Dixon MR画像を用いた内臓脂肪計測があります。",
+      "photos": "About/swallowing.jpg"
+    },
+    {
+      "title": "放射線の理解を広げる科学コミュニケーション",
+      "english": "Radiation Science & Communication",
+      "body": "医療と公衆の両方の場で、放射線に関する科学的な理解を広げ、根拠に基づく判断を支えるアプローチを研究しています。Tampopo Projectの募集や活動報告は専用ページで紹介します。",
+      "photos": "About/Tampopo.jpg"
+    }
+  ],
+  "alumni": [
+    {
+      "name": "吉田 遥",
+      "year": "2025",
+      "course": ""
+    },
+    {
+      "name": "青木 穂乃果",
+      "year": "2025",
+      "course": ""
+    }
+  ],
+  "publicationNote": "2025年以降の業績から、公開情報で確認できた項目を掲載しています（全件ではありません）。researchmap本体に接続できなかったため、researchmap登録情報に基づくJ-GLOBALを参照しています。最新の全業績は各researchmapをご覧ください。",
+  "homePhotos": "",
+  "aboutPhotos": "",
+  "memberPhotos": "",
+  "researchPhotos": "",
+  "tanpopoPhotos": "",
+  "newsPhotos": "",
+  "contactPhotos": "",
+  "aboutHeaderImage": "About/phantom.jpg",
+  "tanpopoHeaderImage": "Tampopo/tampopo-header-v2.png"
+}

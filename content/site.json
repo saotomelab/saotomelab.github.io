@@ -1,47 +1,71 @@
 {
   "siteTitle": "五月女研究室",
   "headline": "五月女研究室",
-  "intro": "Saotome Laboratory",
+  "intro": "",
   "about": "",
   "tanpopo": "福島県外の現在の中高生世代が、将来、福島県出身者とともにライフイベント（交友・結婚・出産）を迎えるとき、他の世代の意見や非科学的主張に惑わされず、自らの知識で考え、主張できるようになるための放射線リスクコミュニケーションを構築するプロジェクトです。",
   "contact": "",
   "news": [
     {
+      "date": "2026-12-24",
+      "title": "クリスマスパーティーを行いました🎄",
+      "body": "クリスマスイブということで、持ち寄った食べ物でクリスマスパーティーを行いました！\nパーティーでは、楽しくおしゃべりをしながらB4の小川さん・庄司さんのクリスマスライブを鑑賞しました。\n",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photos": "News/xmas_party-228c3980.jpg",
+      "id": "7363fd472cdf4e01b58646027cfb30c4"
+    },
+    {
       "date": "2026-12-04",
       "title": "誕生日会（11月・12月生まれ）を行いました。",
       "body": "11月誕生日の庄司さん（B4）と12月誕生日の大嶋くん（M1）の誕生日会を開催しました。\n",
       "photos": "News/S__106700811-9746ccf0.jpg",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "35e6f2d92005418a87547501bc059b57"
     },
     {
       "date": "2026-11-18",
-      "title": "ラジエーションハウス最新刊（第21巻）が発売",
+      "title": "ラジエーションハウス最新刊（第21巻）が発売されました。",
       "body": "五月女教授が医療監修を手掛けているラジエーションハウスの最新刊（第21巻）が発売！",
       "url": "",
       "linkLabel": "",
       "showLink": "非表示",
-      "photos": ""
+      "photos": "News/radiha-1a0c8cf4.jpg",
+      "id": "fecf9944fffd45d48b4edcfcdd2d2196"
     },
     {
       "date": "2026-10-16",
-      "title": "第54回日本磁気共鳴医学会大会への参加報告",
+      "title": "第54回日本磁気共鳴医学会大会への参加しました。",
       "body": "城山ホテル（鹿児島県）で開催された第54回日本磁気共鳴医学会大会に五月女教授・高橋助教・M1の大嶋、五明、山崎が参加しました。学会では、五月女教授の指導の下、M１の3人が学生スタッフとして学会運営補助を行いました。また，高橋助教が，「マルチスケール画像強調処理による深層学習を用いた胸部UTE MR画像における肺結節検出の改善」というテーマで口述発表を行いました。",
-      "photos": "News/photo-778a5d0f.jpg",
-      "showLink": "非表示"
+      "photos": "News/mrm-c3c23334.jpg\nNews/S__106758150-d3cc9afa.jpg",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoPosition": "right",
+      "photoFit": "fill",
+      "id": "87973d6d5fc348de8915341e7df296b4"
     },
     {
       "date": "2026-09-12",
       "title": "JSRT研究発表トレーニングキャンプ2026への参加報告",
       "body": "マホロバ・マインズ（神奈川県）で開催されたJSRT研究発表トレーニングキャンプ2026に五月女教授とB4の是枝が参加しました。",
-      "photos": "News/S__106700821-a93ccfb1.jpg",
-      "showLink": "非表示"
+      "photos": "News/S__106758149-f39eece2-e052503e.jpg\nNews/S__106758148-c9588026-2f6377ff.jpg",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "id": "6caf19e0a0c34aafb325c0568348fd55"
     },
     {
       "date": "2026-09-05",
-      "title": "第20回日本診療放射線学会への参加報告",
+      "title": "第20回日本診療放射線学会への参加しました。",
       "body": "つくば国際展示場（茨城県）で開催された第20回日本診療放射線学会に五月女教授・高橋助教・M1の大嶋、B4の庄司が参加しました。学会では、大嶋君が「fMRI を用いた足関節背屈運動時の脳賦活における再現性評価：ラン間および 1 時間間隔を空けたセッション間再現性の検討」、庄司さんが「3Dプリンタ製鋳型と超軟質ポリウレタンを用いたCRL計測実習用超音波ファントムの試作 」というテーマでポスター発表を行いました。また、大嶋くんが「ヤングチャレンジ賞」を受賞いたしました。",
-      "photos": "News/S__106700816-1ac28abe.jpg　\nNews/S__106700815-5ae2a939.jpg",
-      "showLink": "非表示"
+      "photos": "News/S__106700816-1ac28abe.jpg\nNews/S__106700815-5ae2a939-d9c254d8-35b3b14e-5d1b0587-aba091ed-56a87c31.jpg",
+      "showLink": "非表示",
+      "photoPosition": "right",
+      "photoLayout": "two",
+      "photoSize": "large",
+      "photoFit": "fill",
+      "id": "1b78338a919b475e9aab2c139ea56257"
     },
     {
       "date": "2026-08-28",
@@ -50,19 +74,38 @@
       "photos": "",
       "linkLabel": "論文はこちら",
       "url": "https://www.jstage.jst.go.jp/article/jjrt/82/11/82_26-1705/_article/-char/ja/",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "d763dd14336546d9928e77358f89ff7c"
     },
     {
       "date": "2026-05-08",
-      "title": "2026 ISMRM-ISMRT Annual Meeting and Exhibitionへの参加報告",
-      "body": "International Convention Centre（ケープタウン，南アフリカ）で開催された2026 ISMRM-ISMRT Annual Meeting and Exhibitionに五月女教授・M2の相山、高荒が参加しました。学会では、Ｍ２の学生2名が「」、「」というテーマでポスター発表を行いました。",
+      "title": "2026 ISMRM-ISMRT Annual Meeting and Exhibitionへの参加しました。",
+      "body": "International Convention Centre（ケープタウン，南アフリカ）で開催された2026 ISMRM-ISMRT Annual Meeting and Exhibitionに五月女教授・M2の相山、高荒が参加しました。学会では、相山さんが「Can MOLLI-Based Cardiac T1 Mapping Be Applied for WholeBody T1 Measurement?」、高荒さんが「Delayed Signal fMRI Analysis Using SPM in High-Head-Motion Motor Tasks: Case Reports」というテーマでポスター発表を行いました。",
       "url": "",
       "linkLabel": "",
       "showLink": "非表示",
-      "photos": ""
+      "photos": "News/ismrm-2254a3a5.png\nNews/afurika-042e186b-7be2ccea.jpg",
+      "photoSize": "large",
+      "photoLayout": "single",
+      "photoPosition": "right",
+      "photoFit": "contain",
+      "id": "2163e5927f41493a905af14f9500440c"
     }
   ],
   "members": [
+    {
+      "name": "古川 英光",
+      "englishName": "Furukawa Hidemitsu　",
+      "role": "教授",
+      "group": "共同研究者",
+      "description": "",
+      "image": "",
+      "url": "https://swel.jp/",
+      "linkLabel": "研究室ページ",
+      "showLink": "表示",
+      "institution": "山形大学",
+      "id": "e95f3769c81c464c94c8b66b0c561522"
+    },
     {
       "name": "五月女　康作",
       "role": "教授",
@@ -71,7 +114,8 @@
       "image": "Member/saotome.png",
       "url": "https://researchmap.jp/sao-lab",
       "englishName": "Saotome Kousaku",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "0afadc1e929e4c55952fa475dd5b711b"
     },
     {
       "name": "高橋　将斗",
@@ -81,7 +125,8 @@
       "image": "Member/S__106700822-1c390183.jpg",
       "url": "https://researchmap.jp/takahashima",
       "englishName": "Takahashi Masato",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "5c699f736f714d78b129f3b88bbe640c"
     },
     {
       "name": "髙橋　悠馬",
@@ -91,7 +136,8 @@
       "image": "",
       "url": "",
       "englishName": "Takahashi Yuma",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "d4e8c41babeb417a9444aae75bf81f4c"
     },
     {
       "name": "相山　優香",
@@ -101,7 +147,8 @@
       "image": "",
       "url": "",
       "englishName": "Souyama　Yuka",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "d8db5c18657d458296b96554ffa22a97"
     },
     {
       "name": "高荒　愛結",
@@ -111,7 +158,8 @@
       "image": "",
       "url": "",
       "englishName": "Takaara Ayu",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "d09c7110bf604527919aec825c7efa26"
     },
     {
       "name": "大嶋　和磨",
@@ -121,7 +169,8 @@
       "image": "Member/oosima-d7d3f2a3.jpg",
       "url": "",
       "englishName": "Ooshima Kazuma",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "0e904f355439410681a0f3b3ad65f82e"
     },
     {
       "name": "五明　琉成",
@@ -131,7 +180,8 @@
       "image": "",
       "url": "",
       "englishName": "Gomyo Ryusei",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "2f07446c331141f8a21b67c8f5b56dda"
     },
     {
       "name": "山﨑　大地",
@@ -141,7 +191,8 @@
       "image": "",
       "url": "",
       "englishName": "Yamazaki Daichi",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "4a68e6612ab44d82b0cee0b63bf80742"
     },
     {
       "name": "小川　琴子",
@@ -151,7 +202,8 @@
       "image": "",
       "url": "",
       "englishName": "Ogawa Kotoko",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "cb0d7ffb2b2e46a9bf61d54cc78f6073"
     },
     {
       "name": "是枝 菜々美",
@@ -161,7 +213,8 @@
       "image": "",
       "url": "",
       "englishName": "Koreeda Nanami",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "cb43717ddbae42108859ea79c1ef27e4"
     },
     {
       "name": "松浦 彩恵",
@@ -171,7 +224,8 @@
       "image": "",
       "url": "",
       "englishName": "Matsuura Sae",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "b93d716b37b742488bb31742462ffd4d"
     },
     {
       "name": "庄司 志紀",
@@ -181,10 +235,79 @@
       "image": "",
       "url": "",
       "englishName": "Syouji Shiki",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "ab688ab77534481fa2623ff1df45a3f7"
     }
   ],
   "research": [
+    {
+      "category": "学会発表・講演",
+      "year": "2026",
+      "fiscalYear": "2026",
+      "title": "MOLLI-based T1 mappingを用いてヒト全身臓器のT1値を測ることはできるのか？＋2026 ISMRT参加報告",
+      "details": "相山優香\n第25回茨城MR技術研究会（WEB）",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "boldNames": "",
+      "underlineNames": "",
+      "photos": "",
+      "id": "f96b78df69704aa89e012a47e7d86612"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2026",
+      "fiscalYear": "2026",
+      "title": "Can MOLLI-Based Cardiac T₁ Mapping Be Applied for Whole-Body T₁ Measurement?",
+      "details": "Yuka Soyama, Honoka Aoki, Ayu Takaara, Hidemitsu Furukawa, Kousaku Saotome\n2026 ISMRM & ISMRT Annual Meeting & Exhibition（Capetown, South Africa）",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "boldNames": "",
+      "underlineNames": "",
+      "photos": "",
+      "id": "0ac2ee099ba74b58a9577ee009d489fc"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "fiscalYear": "2025",
+      "title": "T1･T2ファントム計測における計測シーケンスの再現性とファントムの対流の影響",
+      "details": "相山優香、五月女康作、髙荒愛結、大場茜璃、古川英光、山城晶弘\n第53回⽇本磁気共鳴医学会⼤会（姫路）",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "boldNames": "",
+      "underlineNames": "",
+      "photos": "",
+      "id": "0f6b8effd56c4f908c57b9987c8dd421"
+    },
+    {
+      "category": "学会発表・講演",
+      "year": "2025",
+      "fiscalYear": "2025",
+      "title": "T1, T2ゲルファントムの作製過程で起こり得るエラーの検証",
+      "details": "相山優香、五月女康作、大場茜璃、髙荒愛結、古川英光、山城晶弘\n第81回日本放射線技術学会総会学術大会(横浜）",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "boldNames": "",
+      "underlineNames": "",
+      "photos": "",
+      "id": "91acf757e68d49b1bcd4546950cb2f11"
+    },
     {
       "category": "原著論文",
       "year": "2026",
@@ -196,7 +319,8 @@
       "showLink": "表示",
       "boldNames": "高橋将斗",
       "underlineNames": "高橋将斗",
-      "photos": ""
+      "photos": "",
+      "id": "99f06077ef6540bc81a85d592a8f058f"
     },
     {
       "category": "原著論文",
@@ -209,7 +333,8 @@
       "boldNames": "Kousaku Saotome",
       "underlineNames": "Kousaku Saotome",
       "showLink": "表示",
-      "linkLabel": "論文リンク"
+      "linkLabel": "論文リンク",
+      "id": "c139a4b10fa541159ae44bacff433a64"
     },
     {
       "category": "原著論文",
@@ -222,7 +347,8 @@
       "showLink": "表示",
       "boldNames": "M. Takahashi",
       "underlineNames": "M. Takahashi",
-      "photos": ""
+      "photos": "",
+      "id": "1a3660d6c454417e9967ec0193cfac07"
     },
     {
       "category": "原著論文",
@@ -234,7 +360,8 @@
       "highlights": "Masato Takahashi",
       "boldNames": "Masato Takahashi",
       "underlineNames": "Masato Takahashi",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "956285a47e54455cb6dc076259ced0df"
     },
     {
       "category": "原著論文",
@@ -247,7 +374,8 @@
       "showLink": "表示",
       "boldNames": "Masato Takahashi",
       "underlineNames": "Masato Takahashi",
-      "photos": ""
+      "photos": "",
+      "id": "a07bb3cab6f44ae5a95c89d530794fc6"
     },
     {
       "category": "原著論文",
@@ -259,7 +387,8 @@
       "highlights": "M. Takahashi",
       "boldNames": "M. Takahashi",
       "underlineNames": "M. Takahashi",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "bfac6fa50c964268a41fdfdd8294082c"
     },
     {
       "category": "原著論文",
@@ -271,7 +400,8 @@
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
       "underlineNames": "五月女康作",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "ecd569d98b4447a4a79e8d75337341b9"
     },
     {
       "category": "原著論文",
@@ -283,7 +413,8 @@
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
       "underlineNames": "五月女康作",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "0cda00e3ea0344fdb95999f53f89f8f8"
     },
     {
       "category": "学会発表・講演",
@@ -295,7 +426,8 @@
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
       "underlineNames": "高橋将斗",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "0ecf88244aad4260b6ac7385f4d4f99d"
     },
     {
       "category": "学会発表・講演",
@@ -307,7 +439,8 @@
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
       "underlineNames": "高橋将斗",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "a972588dccd94f33bf79a02bae6bb3ad"
     },
     {
       "category": "学会発表・講演",
@@ -319,7 +452,8 @@
       "highlights": "髙橋将斗",
       "boldNames": "髙橋将斗",
       "underlineNames": "髙橋将斗",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "a41bc55a24294b1d89932c08a5e2b9a9"
     },
     {
       "category": "学会発表・講演",
@@ -331,7 +465,8 @@
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
       "underlineNames": "高橋将斗",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "27f54eef9a3341d986ddcde695df2147"
     },
     {
       "category": "学会発表・講演",
@@ -343,7 +478,8 @@
       "highlights": "高橋将斗",
       "boldNames": "高橋将斗",
       "underlineNames": "高橋将斗",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "5eb76aa0343742cb86fbd7dd1565a766"
     },
     {
       "category": "学会発表・講演",
@@ -355,7 +491,8 @@
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
       "underlineNames": "五月女康作",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "4863a7f70b984c8383a54e568dec4076"
     },
     {
       "category": "その他・報告",
@@ -367,7 +504,8 @@
       "highlights": "Kousaku Saotome",
       "boldNames": "Kousaku Saotome",
       "underlineNames": "Kousaku Saotome",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "3b55d19fc8b74f7c87511f4b1bbe9c82"
     },
     {
       "category": "研究費・助成金",
@@ -379,7 +517,8 @@
       "highlights": "五月女康作",
       "boldNames": "五月女康作",
       "underlineNames": "五月女康作",
-      "showLink": "表示"
+      "showLink": "表示",
+      "id": "0175b83857364eb3a6920888f1fd57bb"
     }
   ],
   "projects": [
@@ -387,7 +526,7 @@
       "type": "お知らせ",
       "date": "2026-12-24",
       "title": "第8回たんぽぽプロジェクト開催決定！",
-      "body": "第8回たんぽぽプロジェクトの開催が決定しました。\n開催予定日は、2027/3/11-3/13\n募集開始までしばしお待ちください。",
+      "body": "第8回たんぽぽプロジェクトの開催が決定しました。\n開催日程は、2027/3/11-3/13を予定しています。\n\n募集が開始するまでしばしお待ちください…",
       "summary": "",
       "photos": "",
       "url": "",
@@ -403,9 +542,10 @@
       "body": "2026/8/31-9/2の3日間で第7回たんぽぽプロジェクトを開催（協賛：コニカミノルタ株式会社）しました。\n第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。",
       "photos": "Tampopo/7-00832f66.jpg",
       "url": "",
-      "linkLabel": "",
+      "linkLabel": "詳細はこちらへ",
       "id": "6d11670d81cb4856bd35bd0f004cc74d",
-      "showLink": "非表示"
+      "showLink": "表示",
+      "showExternalLink": "非表示"
     },
     {
       "year": "2026/3/15-3/17",
@@ -426,28 +566,32 @@
       "english": "Phantom Development",
       "body": "X線・CT・MRIの研究で人体の代わりに用いるファントムを開発しています。従来のファントムの精度向上に加え、研究目的に合わせた新しいファントムの企画・試作・実験に取り組みます。",
       "photos": "About/phantom.jpg",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "2b7c3123815e48de983024108fdf8cdf"
     },
     {
       "title": "運動の獲得に伴う脳機能変化の計測",
       "english": "Functional MRI & Motor Learning",
       "body": "新しい運動の獲得や運動機能の再獲得に伴う脳機能の変化を、functional MRIで捉える技術を研究しています。運動課題中の頭部の動きを制御し、再現性と正確性の高いMRI計測環境を構築するとともに、脳機能ネットワークの変化を調べます。",
       "photos": "About/fMRI.jpg",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "c1202fa2d2094c7bb09eb87137ec9948"
     },
     {
       "title": "AIを用いたMR画像の定量評価",
       "english": "AI & Quantitative MRI",
       "body": "深層学習を用いたMR画像の定量評価手法を開発しています。過去の研究テーマには、嚥下時Cine MRIの定量評価、頸部MRA MIP画像の画質改善、全身Dixon MR画像を用いた内臓脂肪計測があります。",
       "photos": "About/swallowing.jpg",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "9774b507e9184fb8ba58129f9862fc53"
     },
     {
       "title": "放射線の理解を広げる科学コミュニケーション",
       "english": "Radiation Science & Communication",
       "body": "医療と公衆の両方の場で、放射線に関する科学的な理解を広げ、根拠に基づく判断を支えるアプローチを研究しています。Tampopo Projectの募集や活動報告は専用ページで紹介します。",
       "photos": "About/Tampopo.jpg",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "682096aed9b94084be17f155337ff9c9"
     }
   ],
   "alumni": [
@@ -455,20 +599,24 @@
       "name": "吉田 遥",
       "year": "2025",
       "course": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "employer": "筑波メディカルセンター病院",
+      "id": "42ab53691a8c4bef8e80fdc8898eb675"
     },
     {
       "name": "青木 穂乃佳",
       "year": "2025",
       "course": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "ed48511c8ff44f78b71f3877c165a22e"
     },
     {
       "name": "牧野 怜衣子",
       "year": "2025",
       "course": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "73da2a0e7a3f47b388cde29b88109874"
     },
     {
       "name": "大場　茜璃",
@@ -479,7 +627,8 @@
       "employer": "",
       "image": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "0d6995a6f92f4f2c9db94dcd5f3418a1"
     }
   ],
   "homePhotos": "",
@@ -499,7 +648,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "7ab4af298f194f8c891e4c60d36762dd"
     },
     {
       "year": "2026",
@@ -508,7 +658,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "482c913201d140b09227474c5c0ae95a"
     },
     {
       "year": "2026",
@@ -517,7 +668,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "ba212e9c90c84fe18e549dc0acf828b0"
     },
     {
       "year": "2026",
@@ -526,7 +678,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "9088cde34a774e42a55470573538b647"
     },
     {
       "year": "2025",
@@ -535,7 +688,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "08feba527de4401ba8d838ea784cb8ab"
     },
     {
       "year": "2025",
@@ -544,7 +698,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "a9ffe8d7a5544a9b9a77376172cbc88c"
     },
     {
       "year": "2025",
@@ -553,7 +708,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "c2190bbd4a2640c783e1de41179c6304"
     },
     {
       "year": "2025",
@@ -562,7 +718,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "5e97419e3869460189d98a75f1bd19c1"
     },
     {
       "year": "2025",
@@ -571,7 +728,8 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "b60197f5f0384377b5beffe52bde486e"
     },
     {
       "year": "2025",
@@ -580,11 +738,12 @@
       "institution": "",
       "body": "",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "id": "8e9a78f9dbba4d9e9b08b6ac9c7cd33d"
     }
   ],
   "instagramUrl": "https://www.instagram.com/saotomelab_official/",
-  "instagramText": "",
+  "instagramText": "最新情報や研究室の日常を発信しています！",
   "contactInstitution": "茨城県立医療大学 保健医療学部 放射線技術科学科",
   "contactAddress": "〒300-0394\n茨城県稲敷郡阿見町阿見4669番地2",
   "contactMapQuery": "茨城県立医療大学 茨城県稲敷郡阿見町阿見4669-2",
@@ -1901,5 +2060,11 @@
   "homeNewsShowLink": "表示",
   "homeNewsLinkLabel": "すべてのNewsを見る",
   "instagramShowLink": "表示",
-  "instagramLinkLabel": "@saotomelab_official"
+  "instagramLinkLabel": "@saotomelab_official",
+  "homeAboutTitle": "医用画像を通して、からだと社会を考える。",
+  "homeAboutBody": "五月女研究室では、医用画像診断のためのファントム開発、脳機能の計測、AIを用いたMR画像の定量評価、放射線の理解を広げる取り組みを進めています。",
+  "homeAboutLinkLabel": "研究紹介はこちらへ",
+  "homeTampopoTitle": "たんぽぽプロジェクト",
+  "homeTampopoBody": "放射線について、自らの知識で考え、伝える力を育む。福島県外の中高生世代に向けた放射線リスクコミュニケーションのプロジェクトです。",
+  "homeTampopoLinkLabel": "プロジェクトを見る"
 }

@@ -52,7 +52,7 @@
     },
     {
       "date": "2026-10-16",
-      "title": "第54回日本磁気共鳴医学会大会への参加しました。",
+      "title": "第54回日本磁気共鳴医学会大会に参加しました。",
       "body": "城山ホテル（鹿児島県）で開催された第54回日本磁気共鳴医学会大会に五月女教授・高橋助教・M1の大嶋、五明、山崎が参加しました。学会では、五月女教授の指導の下、M１の3人が学生スタッフとして学会運営補助を行いました。また，高橋助教が，「マルチスケール画像強調処理による深層学習を用いた胸部UTE MR画像における肺結節検出の改善」というテーマで口述発表を行いました。",
       "photos": "News/mrm-c3c23334.jpg\nNews/S__106758150-d3cc9afa.jpg",
       "showLink": "非表示",
@@ -74,7 +74,7 @@
     {
       "date": "2026-09-09",
       "title": "研究室夏合宿を行いました。",
-      "body": "9/9-9/10の1泊2日で福島県猪苗代町で夏合宿を行いました。\n当日は、福島県立医科大学病院の高橋悠馬（D1）さんも参加して、BBQや花火を楽しみました！\n",
+      "body": "9/9-9/10の1泊2日で福島県猪苗代町で夏合宿を行いました。\n当日は、福島県立医科大学病院の高橋悠馬（D1）さんも参加してくれました。\nあぶくま洞見学やBBQ・花火を通して、研究室メンバーの仲を深めることができました。\n",
       "url": "",
       "linkLabel": "",
       "showLink": "非表示",
@@ -85,7 +85,7 @@
       "linkType": "外部URL",
       "detailBody": "",
       "detailPhotos": "",
-      "photos": "",
+      "photos": "News/3-2-224c1630.jpg\nNews/photo-973b5c68.jpg",
       "id": "fee41a19-2689-463a-a7bd-f0ca9739f260"
     },
     {
@@ -105,7 +105,7 @@
       "date": "2026-09-02",
       "title": "第7回たんぽぽプロジェクトにスタッフとして参加しました。",
       "body": "2026年8月31日〜9月2日に実施された第7回たんぽぽプロジェクトに研究室メンバーがスタッフとして参加しました。",
-      "photos": "",
+      "photos": "News/7-00832f66-753f6e84.jpg",
       "showLink": "非表示"
     },
     {
@@ -123,7 +123,7 @@
       "date": "2026-07-19",
       "title": "2026年オープンキャンパスに参加しました。",
       "body": "2026年7月18・19日に開催された茨城県立医療大学オープンキャンパスに研究室メンバー全員がスタッフとして参加し、MRI・超音波（US）ブースを担当しました。",
-      "photos": "",
+      "photos": "News/okyan_matuura-f64a515d.jpg\nNews/okyan_saotome-976da328.jpg",
       "showLink": "非表示"
     },
     {
@@ -131,15 +131,17 @@
       "date": "2026-07-09",
       "title": "第25回茨城MR技術研究会で発表・講演を行いました。",
       "body": "2026年7月9日にWeb開催された研究会で、相山さん（M2）が一般演題を発表しました。高橋助教は「MR研究でAIを使うと何ができるのか？－深層学習の基礎から研究応用まで－」の特別講演を行いました。",
-      "photos": "",
-      "showLink": "非表示"
+      "photos": "News/mrgizyutukennkyuukai25-ddcdffae.png",
+      "showLink": "表示",
+      "linkLabel": "リンク",
+      "url": "https://www.eizojoho.co.jp/eventsearch/32408/"
     },
     {
       "id": "19154714d6a941fface965a54486f941",
       "date": "2026-06-28",
       "title": "2026年度関東甲信越診療放射線技師学術大会に参加しました。",
-      "body": "2026年6月27・28日に水戸市民会館で開催された大会に、研究室メンバー全員で参加しました。高橋助教はセッション座長と口述発表、五月女教授は講演を行いました。",
-      "photos": "",
+      "body": "2026年6月27・28日に水戸市民会館で開催された大会に参加しました。高橋助教はセッション座長と口述発表、五月女教授は講演を行いました。他の研究室からも多数の学生が参加しました。",
+      "photos": "News/IMG_7050-79b6e746.jpg",
       "showLink": "非表示"
     },
     {
@@ -147,28 +149,47 @@
       "title": "2026 ISMRM-ISMRT Annual Meeting and Exhibitionへの参加しました。",
       "body": "International Convention Centre（ケープタウン，南アフリカ）で開催された2026 ISMRM-ISMRT Annual Meeting and Exhibitionに五月女教授・M2の相山、高荒が参加しました。学会では、相山さんが「Can MOLLI-Based Cardiac T1 Mapping Be Applied for WholeBody T1 Measurement?」、高荒さんが「Delayed Signal fMRI Analysis Using SPM in High-Head-Motion Motor Tasks: Case Reports」というテーマでポスター発表を行いました。",
       "url": "",
-      "linkLabel": "",
-      "showLink": "非表示",
+      "linkLabel": "詳細はこちら",
+      "showLink": "表示",
       "photos": "News/ismrm-2254a3a5.png\nNews/afurika-042e186b-7be2ccea.jpg",
       "photoSize": "large",
       "photoLayout": "single",
       "photoPosition": "right",
       "photoFit": "contain",
-      "id": "2163e5927f41493a905af14f9500440c"
+      "id": "2163e5927f41493a905af14f9500440c",
+      "linkType": "詳細ページ",
+      "detailPhotos": "News/ismrm_gaikan-61e69ae2.jpg\nNews/ismrm_soyama-2effb1b2.jpg\nNews/ismrm_takaara-975659fd.jpg\nNews/ismrm2025_zentai-9b834d12.jpg\nNews/ismrm_zentai_2-331f3796.jpg"
     },
     {
       "id": "2284d5cc1ff84ab6a80e4e8eb090f5f4",
       "date": "2026-04-19",
       "title": "JRC2026に研究室メンバー全員で参加しました。",
       "body": "2026年4月16〜19日にパシフィコ横浜で開催されたJRC2026に研究室メンバー全員で参加しました。大嶋さん（M1）と卒業生の青木さんが研究発表を行い、五月女教授はランチョンセミナーで講演しました。",
-      "photos": "",
+      "photos": "News/jrc2026_zentai-c9a28bd5.jpg\nNews/jrc2026_lunch_koen-e28c5a3c.jpg",
       "showLink": "非表示"
+    },
+    {
+      "date": "2026-04-01",
+      "title": "入学式がありました。",
+      "body": "本研究室では、大学院生4名を新たに迎え入れました。\n大嶋さんは、学部から引き続き本研究室で研究に取り組みます。山崎さん・五明さん（M1）が博士前期課程、高橋さん（D1）が博士後期課程の新メンバーとして加わりました。",
+      "url": "",
+      "linkLabel": "詳細はこちら",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoPosition": "right",
+      "photoFit": "contain",
+      "linkType": "詳細ページ",
+      "detailBody": "",
+      "detailPhotos": "",
+      "photos": "News/nyuugaku-df045e51.jpg",
+      "id": "16f79a49-8f02-430a-a0df-e3eeaeb92448"
     },
     {
       "id": "b0eda2aded3340fbb37ea3df19778333",
       "date": "2026-04-01",
       "title": "2026年度の新メンバーが加わりました。",
-      "body": "松浦さん・庄司さん・是枝さん・小川さん（B4）が研究室に加入しました。大嶋さんは本学大学院へ進学し、M1として引き続き研究に取り組みます。山崎さん・五明さん（M1）が博士前期課程、高橋さん（D1）が博士後期課程の新メンバーとして加わりました。",
+      "body": "松浦さん・庄司さん・是枝さん・小川さん（B4）が研究室に加入しました。",
       "photos": "",
       "showLink": "非表示"
     },
@@ -185,7 +206,7 @@
       "date": "2026-03-18",
       "title": "第6回たんぽぽプロジェクトにスタッフとして参加しました。",
       "body": "2026年3月15〜18日に実施された第6回たんぽぽプロジェクトに、研究室メンバーがスタッフとして参加しました。",
-      "photos": "",
+      "photos": "News/6-7ebcf626-1da28a95.jpg",
       "showLink": "非表示"
     },
     {
@@ -201,8 +222,12 @@
       "date": "2025-08-31",
       "title": "第53回日本磁気共鳴医学会大会に参加しました。",
       "body": "2025年8月29〜31日にアクリエひめじ（兵庫県姫路市）で開催された大会に、五月女教授と相山さん・高荒さん（当時M1）が参加しました。相山さん・高荒さんが研究発表を行い、五月女教授はシンポジウム講演とセッション座長を務めました。",
-      "photos": "",
-      "showLink": "非表示"
+      "photos": "News/jsmrm2025-a441ce28.png",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "single",
+      "photoPosition": "right",
+      "photoFit": "contain"
     },
     {
       "id": "b709f3e018264093974f9ddb918515a1",
@@ -234,14 +259,18 @@
       "title": "2025 ISMRM & ISMRT Annual Meeting & Exhibitionに参加しました。",
       "body": "2025年5月10〜15日にHawaiʻi Convention Center（ホノルル、米国）で開催された国際学会に、五月女教授が参加しました。",
       "photos": "",
-      "showLink": "非表示"
+      "showLink": "表示",
+      "detailPhotos": "News/E689EB10-C8E4-471E-B760-9418D9F9F5F8-f74b2479.jpg\nNews/761CE3E5-351A-4594-8530-5C27756AE8A9-c95bb94b.jpg\nNews/95367E5B-AE27-411C-9E4F-A11CF913F7D5-fdbc11e7.jpg",
+      "linkType": "詳細ページ",
+      "linkLabel": "詳細はこちら",
+      "detailBody": "あ"
     },
     {
       "id": "aa0d213ad3d743e6819773f372993686",
       "date": "2025-04-12",
       "title": "JRC2025に参加しました。",
       "body": "2025年4月10〜13日にパシフィコ横浜で開催されたJRC2025に参加しました。相山さん・高荒さん（当時M1）が研究発表を行いました。",
-      "photos": "",
+      "photos": "News/JRC2025-594b602c.jpeg",
       "showLink": "非表示"
     }
   ],
@@ -297,7 +326,7 @@
       "role": "M2",
       "group": "博士前期課程",
       "description": "",
-      "image": "",
+      "image": "Member/photo-dee75f58.jpg",
       "url": "",
       "englishName": "Souyama　Yuka",
       "showLink": "非表示",
@@ -330,7 +359,7 @@
       "role": "M1",
       "group": "博士前期課程",
       "description": "",
-      "image": "",
+      "image": "Member/IMG_9350-8b483610.png",
       "url": "",
       "englishName": "Gomyo Ryusei",
       "showLink": "非表示",
@@ -341,7 +370,7 @@
       "role": "M1",
       "group": "博士前期課程",
       "description": "",
-      "image": "",
+      "image": "Member/photo-694ddda1.png",
       "url": "",
       "englishName": "Yamazaki Daichi",
       "showLink": "非表示",
@@ -352,7 +381,7 @@
       "role": "B4",
       "group": "学部生",
       "description": "",
-      "image": "",
+      "image": "Member/photo-5a3fcc96.png",
       "url": "",
       "englishName": "Ogawa Kotoko",
       "showLink": "非表示",
@@ -363,7 +392,7 @@
       "role": "B4",
       "group": "学部生",
       "description": "",
-      "image": "",
+      "image": "Member/photo-b4274952.png",
       "url": "",
       "englishName": "Koreeda Nanami",
       "showLink": "非表示",
@@ -374,7 +403,7 @@
       "role": "B4",
       "group": "学部生",
       "description": "",
-      "image": "",
+      "image": "Member/photo-9e24ca62.png",
       "url": "",
       "englishName": "Matsuura Sae",
       "showLink": "非表示",
@@ -385,7 +414,7 @@
       "role": "B4",
       "group": "学部生",
       "description": "",
-      "image": "",
+      "image": "Member/photo-a1b32cbe.jpg",
       "url": "",
       "englishName": "Syouji Shiki",
       "showLink": "非表示",
@@ -678,27 +707,33 @@
     {
       "type": "お知らせ",
       "date": "2026-12-24",
-      "title": "第8回たんぽぽプロジェクト開催決定！",
-      "body": "第8回たんぽぽプロジェクトの開催が決定しました。\n開催日程は、2027/3/11-3/13を予定しています。\n\n募集が開始するまでしばしお待ちください…",
+      "title": "第8回たんぽぽプロジェクト開催決定！日程は、2027/3/11-3/13を予定しています。募集開始までお待ちください…",
+      "body": "",
       "summary": "",
       "photos": "",
       "url": "",
       "linkLabel": "",
       "id": "f83505fc-a27e-4d78-ba0e-0ce7264b9a97",
-      "showLink": "非表示"
+      "showLink": "非表示",
+      "detailPhotos": ""
     },
     {
       "year": "2026/8/31-9/02",
       "type": "実施報告",
       "date": "2026-09-16",
       "title": "第7回たんぽぽプロジェクトの実施報告",
-      "body": "2026/8/31-9/2の3日間で第7回たんぽぽプロジェクトを開催（協賛：コニカミノルタ株式会社）しました。\n第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。",
+      "body": "2026年8月31日〜9月2日の3日間、第7回たんぽぽプロジェクトを開催しました（協賛：コニカミノルタ株式会社）。\n全国の大学・医療機関・研究機関・企業などから参加者24名が集まり、教員・学生・関係機関のスタッフ16名とともに、計40名で実施しました。",
       "photos": "Tampopo/7-00832f66.jpg",
       "url": "",
       "linkLabel": "詳細はこちらへ",
       "id": "6d11670d81cb4856bd35bd0f004cc74d",
       "showLink": "表示",
-      "showExternalLink": "非表示"
+      "showExternalLink": "非表示",
+      "detailPhotos": "Tampopo/DSC_0003-5c16aad3.jpg\nTampopo/DSC_0016-03de4513.jpg\nTampopo/DSC_0019-d0274645.jpg\nTampopo/DSC_0025-2fcf794e.jpg\nTampopo/DSC_0043-f55c6c3f.jpg\nTampopo/DSC_0045-775fef9f.jpg\nTampopo/DSC_0060-c3b524d8.jpg\nTampopo/DSC_0064-dac3c032.jpg\nTampopo/DSC_0066-a682e07b.jpg\nTampopo/DSC_0071-35d20090.jpg\nTampopo/DSC_0080-22879f9c.jpg\nTampopo/DSC_0081-f0c45308.jpg\nTampopo/DSC_0082-987ad25e.jpg\nTampopo/DSC_0083-3543685f.jpg\nTampopo/DSC_0084-57c0e66b.jpg\nTampopo/DSC_0085-9b05e581.jpg\nTampopo/DSC_0087-ac16e4b2.jpg\nTampopo/DSC_0088-677ddfb2.jpg\nTampopo/DSC_0090-29ddbbdf.jpg\nTampopo/DSC_0091-ecbeb789.jpg\nTampopo/DSC_0093-a07cf154.jpg\nTampopo/DSC_0095-294867d6.jpg\nTampopo/DSC_0099-5627cb94.jpg\nTampopo/DSC_0104-53718f56.jpg\nTampopo/DSC_0106-b622aa3f.jpg\nTampopo/DSC_0109-58f75d6c.jpg\nTampopo/DSC_0116-97953890.jpg\nTampopo/DSC_0118-097c12d5.jpg\nTampopo/DSC_0119-4bfa65b8.jpg\nTampopo/DSC_0139-cf258d6a.jpg",
+      "summary": "2026年8月31日〜9月2日の3日間、第7回たんぽぽプロジェクトを開催しました（協賛：コニカミノルタ株式会社）。\n全国の大学・医療機関・研究機関・企業などから参加者24名が集まり、教員・学生・関係機関のスタッフ16名とともに、計40名で実施しました。",
+      "detailBody": "2026年8月31日〜9月2日の3日間、第7回たんぽぽプロジェクトを開催しました（協賛：コニカミノルタ株式会社）。\n全国の大学・医療機関・研究機関・企業などから参加者24名が集まり、教員・学生・関係機関のスタッフ16名とともに、計40名で実施しました。\n\n参加者・スタッフの所属や学年・役割は、開催時点の名簿に基づいて掲載しています。活動の様子は下の写真ギャラリーをご覧ください。",
+      "participantList": "眞壁 彩那 | 福島県立医科大学 保健科学部 診療放射線科学科 | 学部3年\n酒井 悠夏 | 福島県立医科大学 保健科学部 診療放射線科学科 | 学部3年\n西 敦生 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部3年\n長谷川 凰羅 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部3年\n佐々木 祐伍 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部3年\n赤塚 日奈 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n河相 朱李 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n庄司 志紀 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n前沢 幸風 | 茨城県立医療大学大学院 放射線技術科学領域 | 修士1年\n赤羽 妃茉莉 | 駒澤大学 医療健康科学部 診療放射線技術科学科 | 学部3年\n塩見 莉世 | 駒澤大学 医療健康科学部 診療放射線技術科学科 | 学部3年\n関 華汰 | 順天堂大学 保健医療学部 診療放射線学科 | 学部2年\n郷田 笙太 | 順天堂大学 保健医療学部 診療放射線学科 | 学部2年\n栗本 徹大 | 大阪大学大学院 医学系研究科 保健学専攻 | 修士2年\n吉本 咲楽 | 広島国際大学 保健医療学部 診療放射線学科 | 学部3年\n與儀 彩瀬 | 広島国際大学 保健医療学部 診療放射線学科 | 学部3年\n福田 里緒 | 九州大学 医学部保健学科 放射線技術科学専攻 | 学部2年\n有馬 陸功 | 九州大学大学院 医学系学府保健学専攻医用量子線科学分野 | 修士1年\n木村 敏秀 | 独立行政法人国立病院機構 水戸医療センター | 社会人技師\n藤瀬 大助 | 国立研究開発法人 量子科学技術研究開発機構 | 社会人技師\n矢倉 征道 | 社会医療法人同愛会 博愛病院 | 社会人技師\n佐野 滉介 | 島根県立中央病院 | 社会人技師\n山口 大輔 | コニカミノルタ株式会社 | 企業\n深津 幸助 | コニカミノルタ株式会社 | 企業",
+      "staffList": "五月女 康作 | 茨城県立医療大学 | 教員\n髙橋 将斗 | 茨城県立医療大学 | 教員\n坪倉 正治 | 福島県立医科大学 | 教員\n佐藤 久志 | 福島県立医科大学 | 教員\n広藤 喜章 | 福島県立医科大学 | 教員\n藤淵 俊王 | 九州大学 | 教員\n内藤 壮司 | 環境省 環境再生グループ（環境再生・資源循環局） 福島再生・未来志向プロジェクト推進室 | 省庁\n花村 温子 | 埼玉メディカルセンター | 心理療法士\n相山 優香 | 茨城県立医療大学大学院 保健医療科学研究科 | 修士2年\n大嶋 和磨 | 茨城県立医療大学大学院 保健医療科学研究科 | 修士1年\n五明 琉成 | 茨城県立医療大学大学院 保健医療科学研究科 | 修士1年\n山﨑 大地 | 茨城県立医療大学大学院 保健医療科学研究科 | 修士1年\n小川 琴子 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n松浦 彩恵 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n是枝 菜々美 | 茨城県立医療大学 保健医療学部 放射線技術科学科 | 学部4年\n島田 恭弥 | 北海道大学 医学部保健学科 放射線技術科学専攻 | 学部3年"
     },
     {
       "year": "2026/3/15-3/17",
@@ -708,9 +743,10 @@
       "body": "2026/3/15-3/17の3日間で第6回たんぽぽプロジェクトを開催（協賛：環境省）しました。\n第6回は、全国から〇大学、〇技師会、環境省など全〇施設から〇人が参加しました。\n\n",
       "photos": "Tampopo/6-7ebcf626.jpg",
       "url": "",
-      "linkLabel": "",
+      "linkLabel": "詳細はこちらへ",
       "id": "20a5c8836df24779bdc34607433e8d15",
-      "showLink": "非表示"
+      "showLink": "表示",
+      "detailPhotos": "Tampopo/DSC_0032-b2a49892.jpg\nTampopo/DSC_0059-2870c033.jpg\nTampopo/DSC_0071-6cee3ed5.jpg\nTampopo/DSC_0089-efc3ff77.jpg\nTampopo/DSC_0134-99fdd963.jpg\nTampopo/DSC_0147-4ca444c1.jpg\nTampopo/DSC_0148-d7b3246a.jpg\nTampopo/DSC_0149-45557203.jpg\nTampopo/DSC_0150-30ad0a43.jpg\nTampopo/DSC_0151-6efef544.jpg\nTampopo/DSC_0152-3ae670fe.jpg\nTampopo/DSC_0154-9b175a09.jpg\nTampopo/groupwork-9b3763ab.jpg\nTampopo/IMG_4542-7bb0821c.jpg\nTampopo/IMG_4543-1651473c.jpg\nTampopo/IMG_4544-07fba1f7.jpg\nTampopo/IMG_4546-85ce809d.jpg\nTampopo/1-2-87234e28.jpg\nTampopo/1-a5c055ea.jpg\nTampopo/2-34489d05.jpg\nTampopo/3-d71a0f14.jpg\nTampopo/4-1ea868a7.jpg\nTampopo/5-6-52eb26ef.jpg\nTampopo/ALPS-46dee56f.jpg\nTampopo/ALPS-e242b47b.jpg\nTampopo/ALPS-116e4518.jpg\nTampopo/photo-3f7e2a8b.jpg\nTampopo/photo-f2a9b867.jpg\nTampopo/photo-45150b5d.jpg\nTampopo/photo-39b9a621.jpg\nTampopo/photo-6b20dd55.jpg\nTampopo/photo-e4096acb.jpg\nTampopo/photo-910fb75d.jpg\nTampopo/photo-a1719801.jpg\nTampopo/photo-debf96fa.jpg\nTampopo/ALPS-bc2e44f8.jpg\nTampopo/photo-382c0abe.jpg\nTampopo/photo-d98986ef.jpg\nTampopo/photo-1b0c6a88.jpg\nTampopo/photo-af5979a8.jpg\nTampopo/photo-057ba94a.jpg\nTampopo/photo-6cff4cf2.jpg"
     }
   ],
   "researchTopics": [
@@ -754,14 +790,16 @@
       "course": "",
       "showLink": "非表示",
       "employer": "筑波メディカルセンター病院",
-      "id": "42ab53691a8c4bef8e80fdc8898eb675"
+      "id": "42ab53691a8c4bef8e80fdc8898eb675",
+      "institution": "出身：茨城県立医療大学"
     },
     {
       "name": "青木 穂乃佳",
       "year": "2025",
       "course": "",
       "showLink": "非表示",
-      "id": "ed48511c8ff44f78b71f3877c165a22e"
+      "id": "ed48511c8ff44f78b71f3877c165a22e",
+      "institution": "出身：茨城県立医療大学"
     },
     {
       "name": "牧野 怜衣子",
@@ -769,15 +807,16 @@
       "course": "",
       "photos": "",
       "showLink": "非表示",
-      "id": "73da2a0e7a3f47b388cde29b88109874"
+      "id": "73da2a0e7a3f47b388cde29b88109874",
+      "institution": "出身：茨城県立医療大学"
     },
     {
       "name": "大場　茜璃",
       "year": "2024",
       "course": "",
       "englishName": "",
-      "institution": "福島県立医科大学",
-      "employer": "",
+      "institution": "出身：福島県立医科大学",
+      "employer": "東京慈恵会医科大学附属柏病院",
       "image": "",
       "photos": "",
       "showLink": "非表示",
@@ -795,10 +834,64 @@
   "tanpopoHeaderImage": "Tampopo/tampopo-header-v2.png",
   "theses": [
     {
+      "year": "2024",
+      "title": "fMRI における様々な運動タスクの頭部の動きの特徴と賦活領域への影響",
+      "student": "高荒　愛結",
+      "institution": "福島県立医科大学",
+      "body": "",
+      "photos": "",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "linkType": "外部URL",
+      "detailBody": "",
+      "detailPhotos": "",
+      "id": "e97ef98d-ed20-467e-a9ed-597e3091924e"
+    },
+    {
+      "year": "2024",
+      "title": "T1, T2 ゲルファントムの作成過程で起こり得るエラーの検証",
+      "student": "相山　優香",
+      "institution": "福島県立医科大学",
+      "body": "",
+      "photos": "",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "linkType": "外部URL",
+      "detailBody": "",
+      "detailPhotos": "",
+      "id": "ab6c00ba-e355-4f3e-b9ce-5910f00788e3"
+    },
+    {
+      "year": "2024",
+      "title": "脳脊髄液漏出症のMRI検査の実態調査 ",
+      "student": "大場　茜璃",
+      "institution": "福島県立医科大学",
+      "body": "",
+      "photos": "",
+      "url": "",
+      "linkLabel": "",
+      "showLink": "非表示",
+      "photoSize": "large",
+      "photoLayout": "two",
+      "photoFit": "contain",
+      "linkType": "外部URL",
+      "detailBody": "",
+      "detailPhotos": "",
+      "id": "dc793ca3-5b45-4b93-b0a7-bb16a051ac92"
+    },
+    {
       "year": "2026",
       "title": "T1T2値の三次元位置依存性を評価できるファントムの作成",
       "student": "松浦　彩恵",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -808,7 +901,7 @@
       "year": "2026",
       "title": "手関節背屈運動の能動・受動・複合条件における脳賦活の比較― fMRIを用いた検討",
       "student": "是枝　菜々美",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -818,7 +911,7 @@
       "year": "2026",
       "title": "3種類の視覚的合図を用いた手の開閉運動イメージ中のfMRIにおける脳賦活の比較",
       "student": "小川　琴子",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -828,7 +921,7 @@
       "year": "2026",
       "title": "安静時Cine MR画像における舌骨描出に適した撮像条件の検討",
       "student": "庄司　志紀",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -838,7 +931,7 @@
       "year": "2025",
       "title": "fMRIを用いた足関節背屈運動時の脳賦活における 再現性評価：ラン間およびセッション間再現性の検討",
       "student": "大嶋　和磨",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -848,7 +941,7 @@
       "year": "2025",
       "title": "MOOLIおよびT2-prepベースのインラインT１マッピングを用いた広範囲T1値同時計測のための撮像パラメータ検討",
       "student": "青木　穂乃佳",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -858,7 +951,7 @@
       "year": "2025",
       "title": "化粧品に含まれる黒酸化鉄のMRI検査中の発熱を 調べるための実験環境の構築",
       "student": "牧野　怜衣子",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
@@ -868,31 +961,11 @@
       "year": "2025",
       "title": "安静時fMRIにおけるtopup補正が脳機能的結合に与える影響",
       "student": "吉田　遥",
-      "institution": "",
+      "institution": "茨城県立医療大学",
       "body": "",
       "photos": "",
       "showLink": "非表示",
       "id": "5e97419e3869460189d98a75f1bd19c1"
-    },
-    {
-      "year": "2025",
-      "title": "MRIにおける深層学習を用いた画像再構成による影響",
-      "student": "大森　瑞季",
-      "institution": "",
-      "body": "",
-      "photos": "",
-      "showLink": "非表示",
-      "id": "b60197f5f0384377b5beffe52bde486e"
-    },
-    {
-      "year": "2025",
-      "title": "深層学習を用いた嚥下時Cine MRIにおける咽頭運動の定量評価",
-      "student": "阿部　花音",
-      "institution": "",
-      "body": "",
-      "photos": "",
-      "showLink": "非表示",
-      "id": "8e9a78f9dbba4d9e9b08b6ac9c7cd33d"
     }
   ],
   "instagramUrl": "https://www.instagram.com/saotomelab_official/",
@@ -2215,9 +2288,13 @@
   "instagramShowLink": "表示",
   "instagramLinkLabel": "@saotomelab_official",
   "homeAboutTitle": "医用画像を通して、からだと社会を考える。",
-  "homeAboutBody": "五月女研究室では、医用画像診断のためのファントム開発、脳機能の計測、AIを用いたMR画像の定量評価、放射線の理解を広げる取り組みを進めています。",
+  "homeAboutBody": "五月女研究室では、医用画像診断（主にMRI）用ファントム開発、fMRIによる脳機能計測、AI×MRIによる医用画像解析、放射線の理解を広げる取り組みを進めています。",
   "homeAboutLinkLabel": "研究紹介はこちらへ",
   "homeTampopoTitle": "たんぽぽプロジェクト",
   "homeTampopoBody": "放射線について、自らの知識で考え、伝える力を育む。福島県外の中高生世代に向けた放射線リスクコミュニケーションのプロジェクトです。",
-  "homeTampopoLinkLabel": "プロジェクトを見る"
+  "homeTampopoLinkLabel": "応募・活動報告はこちら",
+  "homeIntroMode": "写真のみ",
+  "homeIntroPhotos": "Home/saotome-4865d1f6.png",
+  "homeAboutMode": "文章のみ",
+  "homeAboutPhotos": ""
 }

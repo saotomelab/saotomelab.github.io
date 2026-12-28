@@ -276,7 +276,7 @@
   ],
   "members": [
     {
-      "name": "古川 英光",
+      "name": "古川　英光",
       "englishName": "Furukawa Hidemitsu　",
       "role": "教授",
       "group": "共同研究者",
@@ -287,6 +287,22 @@
       "showLink": "表示",
       "institution": "山形大学",
       "id": "e95f3769c81c464c94c8b66b0c561522"
+    },
+    {
+      "name": "相馬　裕一郎",
+      "englishName": "Soma Yuichirou",
+      "role": "助教",
+      "group": "共同研究者",
+      "description": "",
+      "image": "",
+      "url": "https://tsukuba-seikei.jp/update/staff/1120",
+      "linkLabel": "プロフィール",
+      "showLink": "表示",
+      "institution": "筑波大学",
+      "linkType": "外部URL",
+      "detailBody": "",
+      "detailPhotos": "",
+      "id": "5f14156c-fa46-42a1-9511-de143fbf76b2"
     },
     {
       "name": "五月女　康作",
@@ -315,11 +331,12 @@
       "role": "D1",
       "group": "博士後期課程",
       "description": "",
-      "image": "",
+      "image": "Member/takahashi_yuma-4a1524b5.jpg",
       "url": "",
       "englishName": "Takahashi Yuma",
       "showLink": "非表示",
-      "id": "d4e8c41babeb417a9444aae75bf81f4c"
+      "id": "d4e8c41babeb417a9444aae75bf81f4c",
+      "institution": "福島県立医科大学附属病院"
     },
     {
       "name": "相山　優香",
@@ -388,7 +405,7 @@
       "id": "cb0d7ffb2b2e46a9bf61d54cc78f6073"
     },
     {
-      "name": "是枝 菜々美",
+      "name": "是枝　菜々美",
       "role": "B4",
       "group": "学部生",
       "description": "",
@@ -399,7 +416,7 @@
       "id": "cb43717ddbae42108859ea79c1ef27e4"
     },
     {
-      "name": "松浦 彩恵",
+      "name": "松浦　彩恵",
       "role": "B4",
       "group": "学部生",
       "description": "",
@@ -410,7 +427,7 @@
       "id": "b93d716b37b742488bb31742462ffd4d"
     },
     {
-      "name": "庄司 志紀",
+      "name": "庄司　志紀",
       "role": "B4",
       "group": "学部生",
       "description": "",
